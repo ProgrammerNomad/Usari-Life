@@ -1,6 +1,6 @@
 # Usari Life: initial development plan
 
-Status: proposal awaiting director approval. Date: 2026-12-09 (Asia/Calcutta).
+Status: original proposal; the director's explicit Milestone 1 scope supersedes its proposed foundation naming. Milestone 1 is implemented; see [milestone-1.md](milestone-1.md). Later architecture remains a proposal. Date: 2026-12-09 (Asia/Calcutta).
 
 ## Inspection evidence
 
@@ -138,6 +138,10 @@ For each significant change, run focused validation and an appropriate Studio Pl
 - Obtain device/player-count targets before setting performance budgets. Defer persistence, final geography and major asset/style commitments to separate decisions.
 
 ## Development log
+
+### 2026-12-09 — Milestone 1 completed
+
+Live MCP connected. Created pre-change Git checkpoint `c232da2`, implemented the director's exact folder hierarchy, four minimal config ModuleScripts and one temporary development SpawnLocation. Client/server Play Test, spawn, module loading, hierarchy and preservation checks passed. Saved the local place and exported module sources; no publication. Full evidence and limits: [milestone-1.md](milestone-1.md).
 
 ### 2026-12-09 — Initial inspection and proposal
 
