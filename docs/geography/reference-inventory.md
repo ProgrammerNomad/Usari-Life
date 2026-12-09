@@ -4,6 +4,37 @@ Status: REF-001 Google Maps URL received and visually inspected on 2026-12-09. A
 
 ## Evidence categories
 
+### Phase 2 collection categories
+
+These A–E categories organize evidence requests, not confirmed spatial features. REF IDs identify evidence; RES/HOME and other feature IDs identify provisional features. One reference can cover several categories. Preserve existing IDs, and do not assign named roads or the bank to placeholder feature IDs without independent confirmation.
+
+| Category | Coverage to collect | Current evidence | Missing evidence and acceptance questions |
+| --- | --- | --- | --- |
+| A — Residential area | Approximately 22 village houses/properties; individual positions; residential lanes; courtyards; property boundaries | Director's approximate count; REF-001 qualitative built-up context; REF-007 unverified aerial attachment | Original house/front/entrance photographs, director identification, independent location references, courtyard observations and boundary evidence. Confirm house versus property/compound count; do not infer boundaries from roofs or fences alone. |
+| B — Separate home | HOME-001; director's home approximately 200 m outside the main cluster; connecting road | Director's report only; location placeholder below | Original home/approach photographs, annotated identification, independent position, named distance endpoints, straight-line versus route distance and measuring method. Inclusion in the 22-house count remains unknown. |
+| C — Roads | Bargarh Road (135BB); Usari Street Number 1; Usari Street Number 2; other connecting roads and lanes | Labels visually confirmed in REF-001, not surveyed alignments | Original sequential/360 road photographs, junction and road-sign photographs, widths and surface observations, independent licensed alignment data or field observations; identify home access route. |
+| D — Public landmarks | Allahabad UP Gramin Bank; school; other public buildings and landmarks | Bank label in REF-001; school in director's brief | Original exterior/sign/entrance photographs, director identification, current names/use, independent location and school site evidence. No new bank feature ID is created here. |
+| E — Natural environment | Ponds; river; small mountain; agricultural fields; trees and vegetation | Director's brief; REF-001 broad land-use observations; REF-007 provenance unresolved | Original landscape photographs, named/annotated feature identification, seasonal water observations, slope/elevation measurements and licensed geographic data. Confirm individual water features, hill identity, crops/season and vegetation types. |
+
+### HOME-001 location intake placeholder
+
+This points to the existing HOME-001 record; it does not create a second home or a geographic placement.
+
+| Field | Current value |
+| --- | --- |
+| Geographic position / simulation position | Unknown / unknown |
+| Map annotation | Awaiting director's red-circle identification; annotation alone is not geometry |
+| Approximate separation | About 200 metres, director-reported estimate; not a measured value |
+| Distance start and end reference points | Unknown |
+| Distance interpretation and uncertainty | Unknown: route length versus straight-line separation unresolved |
+| Connection to village | Road connection reported by director; route, width, junction and road feature ID unknown |
+| Included in approximately 22 houses? | Unknown; do not assume inclusion or exclusion |
+| Required evidence | Original home and approach photos, independent location reference, endpoints/method for distance, location annotations |
+
+### Collection formats and pending slots
+
+Use [the annotation convention](annotation-convention.md) for annotated satellite screenshots and identification sketches. These are pending requests, not additional received sources.
+
 | Reference ID | Category | Intended information | Current state |
 | --- | --- | --- | --- |
 | REF-001 | Google Maps satellite view | Qualitative context and visible map labels only | URL received; screenshot captured; no tracing/derivation or game import |
@@ -12,8 +43,10 @@ Status: REF-001 Google Maps URL received and visually inspected on 2026-12-09. A
 | REF-004 | Original landmark photographs | School, river, ponds, hill and identifiable anchors | Awaiting files |
 | REF-005 | Distance observations | Scale checks and outlying-home separation | Awaiting measurements |
 | REF-006 | Terrain observations | Slopes, relative elevations, drainage and seasonal water | Awaiting observations |
+| REF-008 | Annotated reference screenshot or identification sketch | Director's home/landmark identification and qualitative area notes | Awaiting file and annotation manifest; parent source and restrictions must be retained |
+| REF-009 | Appropriately licensed geographic dataset | Independent reconstruction evidence with declared CRS, accuracy and permitted use | Awaiting dataset, source, licensing evidence and metadata |
 
-REF-002 through REF-006 remain intake slots, not received sources. Assign additional IDs for distinct datasets or photo batches. Each image within a batch needs its own filename and capture metadata.
+REF-002 through REF-006, REF-008 and REF-009 remain intake slots, not received sources. REF-007 is the received attachment described below. Assign additional IDs for distinct datasets or photo batches. Each image within a batch needs its own filename and capture metadata. Slot numbers and filenames do not establish capture order or location.
 
 ## REF-001 — first Google Maps reference
 
@@ -84,6 +117,57 @@ Suggested columns:
 Leave unknown values blank in the manifest; import them as JSON null. Do not infer GPS from filenames. For 360 images record whether the original is equirectangular, its heading alignment if known, and stitching artifacts. Preserve original files; any crop, blur or downsample is a separately tracked derivative.
 
 ## Source acceptance checklist
+
+### Intake record template (copy for each new file)
+
+Use `unknown` for missing values; leave dates unknown rather than substituting the received date. A batch manifest may hold one row per file with these same fields. Placeholders below are instructions, not evidence records.
+
+```text
+Reference ID / file ID:
+Collection category: A / B / C / D / E (one or more)
+Filename and local path or source URL:
+Original filename (if renamed) / checksum:
+Source type and provider or photographer:
+Capture date: unknown
+Received date:
+Location or descriptive viewpoint: unknown
+Facing direction / route sequence (for roads or 360): unknown
+Feature IDs (only if identified; otherwise unresolved):
+Parent reference ID / annotation version (if a derivative):
+License or permission evidence: unknown
+Licensing status: unknown / under_review / documented_permitted_use / restricted
+Permitted use / restrictions / attribution:
+Observation IDs and statements:
+Evidence type for each statement: observed / reported / estimated / measured
+Confidence for each statement: high / medium / low / unassessed
+Reason for confidence / uncertainties / contradictory references:
+Measurement endpoints, units, method and uncertainty (if any): unknown
+Reviewer / review date / approval scope: pending
+```
+
+An observation can be high-confidence evidence of a label but not of current ground truth. Use `observed` only for directly inspected content and specify what was inspected; `reported` for someone's account; `estimated` for approximations; `measured` only with endpoints, units and method. Unknown observation confidence is `unassessed`, not high by default. Rights status and geographic confidence are independent: reliable observations do not establish reuse permission.
+
+### Validation for every new reference
+
+- Confirm filename/source actually exist; retain the original filename and a checksum for received files.
+- Record capture date separately from receipt date, and a known location or descriptive viewpoint. Do not infer location from an unverified image match.
+- Record licensing status, source/owner, evidence, attribution and the particular allowed use; unknown permission blocks construction/asset use.
+- Record each observation's evidence type, confidence and justification; separate the measured value from the director's original estimate.
+- For annotated files, retain the unaltered parent, author/date/version, legend and ambiguity notes. Do not convert annotations into coordinates or geometry.
+- Check duplicates, unresolved feature identity, contradictory observations and seasonal differences before accepting a reference.
+- For this phase, update evidence documentation only. Do not promote annotations to the feature register or machine-readable geometry without independent reference review and approval.
+
+### Reconstruction readiness — still missing
+
+1. Director annotations identifying the home, cluster and public/natural landmarks, including whether the home is within the approximate 22-house count.
+2. Original village/house, courtyard, home approach, school/bank and natural-landscape photographs with source/date/location descriptions.
+3. Original road/360 sequences showing named roads, residential lanes, junctions and the home connection.
+4. A licensed independent geographic dataset or sufficient original field measurements for each proposed construction area's layout; Google imagery is not a geometry source.
+5. Actual measurements with endpoints and uncertainty, especially the meaning and verification of the approximately 200 m distance; road widths, building dimensions and terrain/water observations.
+6. Verified reference provenance/rights, including REF-007 if it is to be used; confirmed north, geographic anchor, horizontal/vertical coordinate references and approved studs-per-metre scale.
+7. Director approval of evidence-backed geometry and the bounded construction scope. Missing data may stay unresolved outside that scope, but must not be invented to complete it.
+
+### Final acceptance
 
 - Source and capture date recorded; unknowns explicit.
 - Original files preserved and references linked to feature IDs.

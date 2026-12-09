@@ -17,6 +17,8 @@ Milestone 2 authorizes documentation and placeholder data only. No construction,
 | GEO-009 | Private originals outside Git; commit reviewed metadata only | Working intake convention | Review disclosure before committing precise/private source data |
 | GEO-010 | Existing spawn/flat terrain are technical placeholders | Established from Milestone 1 | Do not derive village geography from them |
 | GEO-011 | No Roblox data loader or generation in this milestone | Required scope | Machine-readable file is documentation, not executable scene input |
+| GEO-012 | Six-mark annotation legend for reference identification only | Required by director, Phase 2 | Circles, outlines and lines never become confirmed geometry automatically; no Google/Street View tracing |
+| GEO-013 | A–E evidence categories and per-file intake/observation validation | Required by director, Phase 2 | Separate direct observations, reports, estimates and measurements; retain uncertainty and rights status |
 
 ## Approval record format
 
@@ -33,6 +35,10 @@ Record decision ID, proposal/version, supporting references, alternatives, decis
 - Which property/interior details should remain private or be simplified?
 
 ## Development log
+
+2026-12-09 — Phase 2 collection preparation: organized A–E reference categories, retained the existing HOME-001 as an unresolved location placeholder, reserved REF-008/REF-009 intake slots, and added annotation and per-file validation conventions. Added the missing-evidence checklist and construction approval gate. No source files, coordinates, measurements, house positions or geometry were invented. No Studio operations performed; feature registers remain unchanged.
+
+Phase 2 validation passed: all five categories and six annotation marks present; relative documentation links resolve; both feature registers are unchanged from the prior commit; the Roblox place is byte-for-byte identical to the committed Milestone 1 file. Documentation whitespace checks passed. No Play Test needed for documentation-only changes.
 
 2026-12-09 — First reference intake: registered REF-001 Google Maps URL and a locally captured screenshot, with six qualitative observations and bounded confidence. Recorded the user attachment separately as REF-007 because its provenance and correspondence remain unknown. No geometry derived or traced. Feature-register Markdown, machine-readable feature register and Roblox place remain unchanged; await independent references and director annotations. Screenshots/images remain outside Git and Roblox.
 

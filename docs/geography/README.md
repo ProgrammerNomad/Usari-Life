@@ -7,12 +7,15 @@ This framework records evidence for reconstructing Usari Mafi. It does not estab
 ## Files
 
 - [Reference inventory](reference-inventory.md): evidence, provenance, rights and intake.
+- [Annotation convention](annotation-convention.md): six-mark legend, source restrictions and simple handoff manifest.
 - [Feature register](feature-register.md): stable feature IDs and unresolved counts.
 - [Measurement plan](measurement-plan.md): collection procedure and coordinate proposal.
 - [Reconstruction decisions](reconstruction-decisions.md): approval gates and decision history.
 - [Machine-readable register](../../world/geography/features.placeholder.json): versioned placeholder data and independent geometry collections.
 
 ## Reference handoff
+
+Phase 2 collection is organized into A residential area, B separate home, C roads, D public landmarks and E natural environment. See the inventory for the category checklist, HOME-001 location placeholder, per-file intake template and reconstruction readiness gaps. Existing feature IDs and geometry remain unchanged during this evidence collection phase.
 
 Start with one overview map/reference link, north direction if known, a marked main cluster, and labels for the school, your home, roads, ponds, river and hill. Label uncertain information as uncertain. Do not draw guessed property boundaries to fill gaps.
 
