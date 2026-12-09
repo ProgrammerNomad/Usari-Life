@@ -34,6 +34,8 @@ Record decision ID, proposal/version, supporting references, alternatives, decis
 
 ## Development log
 
+2026-12-09 — First reference intake: registered REF-001 Google Maps URL and a locally captured screenshot, with six qualitative observations and bounded confidence. Recorded the user attachment separately as REF-007 because its provenance and correspondence remain unknown. No geometry derived or traced. Feature-register Markdown, machine-readable feature register and Roblox place remain unchanged; await independent references and director annotations. Screenshots/images remain outside Git and Roblox.
+
 2026-12-09: Prepared five geography documents and a schema-versioned JSON placeholder register. Recorded the director's approximate feature inventory without coordinates or layout. Geographic origin, world origin, scale, boundaries, connections and elevation remain unknown. No Studio tools or object mutations were used for Milestone 2.
 
 Validation passed: JSON parsing, 31 unique feature IDs including 22 residential slots and HOME-001, empty geometry/reference collections, null origins and scale, unapproved placeholder status, and local documentation links. The place file SHA-256 remained `C75F4200B2C41CB850A6CEA703081ED09AC990E93D210D05240A27B46904EE7D` before and after documentation work. No Play Test was needed for this documentation-only change. Commit details are reported in the completion message.
