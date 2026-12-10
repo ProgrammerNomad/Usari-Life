@@ -1,6 +1,6 @@
 # Director layout corrections — 2026-12-10
 
-Status: clarification pending; no placement or terrain changes applied. Existing fictional v0.1 is preserved at commit 73e0925, not accepted as real geography.
+Status: director subsequently confirmed that the rivers join and authorized a provisional revision. See [v0.2 implementation and remaining assumptions](../layout-revision-v0.2.md). Existing fictional v0.1 is preserved at commit 73e0925, not accepted as real geography.
 
 ## New reference intake
 

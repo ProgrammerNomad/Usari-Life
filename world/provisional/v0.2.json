@@ -1,0 +1,90 @@
+{
+  "version": "0.2",
+  "verification": "UNVERIFIED",
+  "geographic_coordinates": null,
+  "studs_per_metre": 2,
+  "axis": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "basis": "Director verbal topology. Authored coordinates; not traced Google imagery.",
+  "supersedes": "v0.1.json HOME_SEPARATE_01 and original river layout; v0.1-placed.json remains historical only",
+  "features": [
+    {
+      "id": "HOME_SEPARATE_01",
+      "represents": "HOME-001 director home",
+      "position_studs": [
+        1750,
+        13.5822,
+        250
+      ],
+      "yaw_degrees": 90
+    },
+    {
+      "id": "RIVER_01",
+      "position_studs": [
+        2000,
+        8,
+        0
+      ]
+    },
+    {
+      "id": "RIVER_02",
+      "position_studs": [
+        1100,
+        8,
+        1250
+      ]
+    },
+    {
+      "id": "CONFLUENCE_01",
+      "position_studs": [
+        1999.3364,
+        8,
+        1000
+      ]
+    },
+    {
+      "id": "HOME_ROAD_JUNCTION",
+      "position_studs": [
+        1800,
+        null,
+        0
+      ]
+    }
+  ],
+  "assumptions": [
+    "Village reference at simulation origin; main river crossing x2000 gives authored 1 km east offset.",
+    "Confluence placed 500 m south of road crossing as an editable prototype choice; director confirmed join only, not distance endpoint or bearing.",
+    "Home south of main road is an authored placement pending field confirmation; former 200 m prototype separation no longer applies.",
+    "No UP-MP border location or surveyed height assigned."
+  ],
+  "preserved": "22 house placements, school, two ponds, hill and existing architecture",
+  "terrain_edit_bounds_studs": [
+    {
+      "min": [
+        -480,
+        -24,
+        240
+      ],
+      "max": [
+        800,
+        32,
+        360
+      ]
+    },
+    {
+      "min": [
+        800,
+        -24,
+        -448
+      ],
+      "max": [
+        2432,
+        32,
+        1408
+      ]
+    }
+  ]
+}
