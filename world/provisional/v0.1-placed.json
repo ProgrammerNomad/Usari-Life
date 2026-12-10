@@ -1,0 +1,4333 @@
+{
+  "note": "Water models are metadata pivots; zero extents do not mean zero water size. Engine Terrain holds actual water.",
+  "studs_per_metre": 2,
+  "fictional": true,
+  "features": [
+    {
+      "folder": "Residential",
+      "position_studs": {
+        "y": 9.229896545410156,
+        "x": -150,
+        "z": -70
+      },
+      "id": "HOUSE_01",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 10.000000562866568,
+      "size_studs": {
+        "y": 11,
+        "x": 22,
+        "z": 19
+      }
+    },
+    {
+      "folder": "Residential",
+      "position_studs": {
+        "y": 9.722821235656738,
+        "x": -104,
+        "z": -86
+      },
+      "id": "HOUSE_02",
+      "status": "UNVERIFIED",
+      "yaw_degrees": -8.000000791802712,
+      "size_studs": {
+        "y": 12,
+        "x": 24,
+        "z": 21
+      }
+    },
+    {
+      "folder": "Residential",
+      "position_studs": {
+        "y": 10.173807144165039,
+        "x": -58,
+        "z": -66
+      },
+      "id": "HOUSE_03",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 15.000000417413029,
+      "size_studs": {
+        "y": 13,
+        "x": 26,
+        "z": 23
+      }
+    },
+    {
+      "folder": "Residential",
+      "position_studs": {
+        "y": 9.725692749023438,
+        "x": -165,
+        "z": -18
+      },
+      "id": "HOUSE_04",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 30.000000834826057,
+      "size_studs": {
+        "y": 11,
+        "x": 28,
+        "z": 19
+      }
+    },
+    {
+      "folder": "Residential",
+      "position_studs": {
+        "y": 9.815814971923828,
+        "x": -112,
+        "z": -25
+      },
+      "id": "HOUSE_05",
+      "status": "UNVERIFIED",
+      "yaw_degrees": -4.999999427659637,
+      "size_studs": {
+        "y": 12,
+        "x": 22,
+        "z": 21
+      }
+    },
+    {
+      "folder": "Residential",
+      "position_studs": {
+        "y": 11.137928009033203,
+        "x": -62,
+        "z": -12
+      },
+      "id": "HOUSE_06",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 8.000000791802712,
+      "size_studs": {
+        "y": 13,
+        "x": 24,
+        "z": 23
+      }
+    },
+    {
+      "folder": "Residential",
+      "position_studs": {
+        "y": 12.910562515258789,
+        "x": -130,
+        "z": 65
+      },
+      "id": "HOUSE_07",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 175.00000600818353,
+      "size_studs": {
+        "y": 11,
+        "x": 26,
+        "z": 19
+      }
+    },
+    {
+      "folder": "Residential",
+      "position_studs": {
+        "y": 13.688468933105469,
+        "x": -82,
+        "z": 74
+      },
+      "id": "HOUSE_08",
+      "status": "UNVERIFIED",
+      "yaw_degrees": -169.99999334703236,
+      "size_studs": {
+        "y": 12,
+        "x": 28,
+        "z": 21
+      }
+    },
+    {
+      "folder": "Residential",
+      "position_studs": {
+        "y": 14.7116117477417,
+        "x": -34,
+        "z": 90
+      },
+      "id": "HOUSE_09",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 169.99999334703236,
+      "size_studs": {
+        "y": 13,
+        "x": 22,
+        "z": 23
+      }
+    },
+    {
+      "folder": "Residential",
+      "position_studs": {
+        "y": 14.012768745422363,
+        "x": -150,
+        "z": 118
+      },
+      "id": "HOUSE_10",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 159.99999534548672,
+      "size_studs": {
+        "y": 11,
+        "x": 24,
+        "z": 19
+      }
+    },
+    {
+      "folder": "Residential",
+      "position_studs": {
+        "y": 14.213168144226074,
+        "x": -95,
+        "z": 130
+      },
+      "id": "HOUSE_11",
+      "status": "UNVERIFIED",
+      "yaw_degrees": -178.00000267657154,
+      "size_studs": {
+        "y": 12,
+        "x": 26,
+        "z": 21
+      }
+    },
+    {
+      "folder": "Residential",
+      "position_studs": {
+        "y": 14.266961097717285,
+        "x": -43,
+        "z": 142
+      },
+      "id": "HOUSE_12",
+      "status": "UNVERIFIED",
+      "yaw_degrees": -164.99999434625954,
+      "size_studs": {
+        "y": 13,
+        "x": 28,
+        "z": 23
+      }
+    },
+    {
+      "folder": "Residential",
+      "position_studs": {
+        "y": 12.246562004089355,
+        "x": 35,
+        "z": -65
+      },
+      "id": "HOUSE_13",
+      "status": "UNVERIFIED",
+      "yaw_degrees": -10.000000562866568,
+      "size_studs": {
+        "y": 11,
+        "x": 22,
+        "z": 19
+      }
+    },
+    {
+      "folder": "Residential",
+      "position_studs": {
+        "y": 12.887422561645508,
+        "x": 82,
+        "z": -75
+      },
+      "id": "HOUSE_14",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 12.000000333930423,
+      "size_studs": {
+        "y": 12,
+        "x": 24,
+        "z": 21
+      }
+    },
+    {
+      "folder": "Residential",
+      "position_studs": {
+        "y": 13.829086303710938,
+        "x": 137,
+        "z": -62
+      },
+      "id": "HOUSE_15",
+      "status": "UNVERIFIED",
+      "yaw_degrees": -18.000000500895634,
+      "size_studs": {
+        "y": 13,
+        "x": 26,
+        "z": 23
+      }
+    },
+    {
+      "folder": "Residential",
+      "position_studs": {
+        "y": 13.507442474365234,
+        "x": 28,
+        "z": -17
+      },
+      "id": "HOUSE_16",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 8.000000791802712,
+      "size_studs": {
+        "y": 11,
+        "x": 28,
+        "z": 19
+      }
+    },
+    {
+      "folder": "Residential",
+      "position_studs": {
+        "y": 14.615782737731934,
+        "x": 80,
+        "z": -22
+      },
+      "id": "HOUSE_17",
+      "status": "UNVERIFIED",
+      "yaw_degrees": -4.999999427659637,
+      "size_studs": {
+        "y": 12,
+        "x": 22,
+        "z": 21
+      }
+    },
+    {
+      "folder": "Residential",
+      "position_studs": {
+        "y": 15.809414863586426,
+        "x": 142,
+        "z": -12
+      },
+      "id": "HOUSE_18",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 18.000000500895634,
+      "size_studs": {
+        "y": 13,
+        "x": 24,
+        "z": 23
+      }
+    },
+    {
+      "folder": "Residential",
+      "position_studs": {
+        "y": 15.882065773010254,
+        "x": 30,
+        "z": 76
+      },
+      "id": "HOUSE_19",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 175.00000600818353,
+      "size_studs": {
+        "y": 11,
+        "x": 26,
+        "z": 19
+      }
+    },
+    {
+      "folder": "Residential",
+      "position_studs": {
+        "y": 16.671844482421875,
+        "x": 82,
+        "z": 85
+      },
+      "id": "HOUSE_20",
+      "status": "UNVERIFIED",
+      "yaw_degrees": -169.99999334703236,
+      "size_studs": {
+        "y": 12,
+        "x": 28,
+        "z": 21
+      }
+    },
+    {
+      "folder": "Residential",
+      "position_studs": {
+        "y": 17.428640365600586,
+        "x": 137,
+        "z": 65
+      },
+      "id": "HOUSE_21",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 164.99999434625954,
+      "size_studs": {
+        "y": 13,
+        "x": 22,
+        "z": 23
+      }
+    },
+    {
+      "folder": "Residential",
+      "position_studs": {
+        "y": 15.682741165161133,
+        "x": 143,
+        "z": 123
+      },
+      "id": "HOUSE_22",
+      "status": "UNVERIFIED",
+      "yaw_degrees": -178.00000267657154,
+      "size_studs": {
+        "y": 11,
+        "x": 24,
+        "z": 19
+      }
+    },
+    {
+      "folder": "Residential",
+      "position_studs": {
+        "y": 12.461753845214844,
+        "x": 600,
+        "z": 0
+      },
+      "id": "HOME_SEPARATE_01",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 90.00000250447816,
+      "size_studs": {
+        "y": 15,
+        "x": 32,
+        "z": 27
+      }
+    },
+    {
+      "folder": "Facilities",
+      "position_studs": {
+        "y": 26.709095001220703,
+        "x": -70,
+        "z": -153.75
+      },
+      "id": "SCHOOL_01",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 26.5,
+        "x": 88,
+        "z": 91.5
+      }
+    },
+    {
+      "folder": "WaterBodies",
+      "position_studs": {
+        "y": 8,
+        "x": 100,
+        "z": -145
+      },
+      "id": "POND_01",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 0,
+        "x": 0,
+        "z": 0
+      }
+    },
+    {
+      "folder": "WaterBodies",
+      "position_studs": {
+        "y": 8,
+        "x": -180,
+        "z": 165
+      },
+      "id": "POND_02",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 0,
+        "x": 0,
+        "z": 0
+      }
+    },
+    {
+      "folder": "WaterBodies",
+      "position_studs": {
+        "y": 8,
+        "x": 100,
+        "z": 300
+      },
+      "id": "RIVER_01",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 0,
+        "x": 0,
+        "z": 0
+      }
+    },
+    {
+      "folder": "Landmarks",
+      "position_studs": {
+        "y": 106.83880615234375,
+        "x": -320,
+        "z": -260
+      },
+      "id": "MOUNTAIN_01",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 47.90410614013672,
+        "x": 142.66549682617188,
+        "z": 138.82598876953125
+      }
+    },
+    {
+      "folder": "Landmarks",
+      "position_studs": {
+        "y": 17.899999618530273,
+        "x": -240,
+        "z": 278.2261047363281
+      },
+      "id": "BRIDGE_PROVISIONAL",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4.800000190734863,
+        "x": 9.699999809265137,
+        "z": 68
+      }
+    },
+    {
+      "folder": "Terrain",
+      "position_studs": {
+        "y": 14.109786987304688,
+        "x": -299,
+        "z": 110
+      },
+      "id": "FIELD_01",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 2.7106664180755615,
+        "x": 94.5,
+        "z": 99
+      }
+    },
+    {
+      "folder": "Terrain",
+      "position_studs": {
+        "y": 14.027777671813965,
+        "x": -319.5,
+        "z": -75
+      },
+      "id": "FIELD_02",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 8.191920280456543,
+        "x": 88.5,
+        "z": 99
+      }
+    },
+    {
+      "folder": "Terrain",
+      "position_studs": {
+        "y": 32.695343017578125,
+        "x": -169,
+        "z": -270
+      },
+      "id": "FIELD_03",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 30.164260864257812,
+        "x": 94.5,
+        "z": 99
+      }
+    },
+    {
+      "folder": "Terrain",
+      "position_studs": {
+        "y": 14.749053955078125,
+        "x": -32,
+        "z": -290
+      },
+      "id": "FIELD_04",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 5.583066940307617,
+        "x": 118.5,
+        "z": 99
+      }
+    },
+    {
+      "folder": "Terrain",
+      "position_studs": {
+        "y": 11.575069427490234,
+        "x": 142.5,
+        "z": -272.5
+      },
+      "id": "FIELD_05",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 2.619598150253296,
+        "x": 112.5,
+        "z": 99
+      }
+    },
+    {
+      "folder": "Terrain",
+      "position_studs": {
+        "y": 13.200580596923828,
+        "x": 287,
+        "z": -192.5
+      },
+      "id": "FIELD_06",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4.394471168518066,
+        "x": 106.5,
+        "z": 119
+      }
+    },
+    {
+      "folder": "Terrain",
+      "position_studs": {
+        "y": 14.185003280639648,
+        "x": 426,
+        "z": -195
+      },
+      "id": "FIELD_07",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 6.372831344604492,
+        "x": 94.5,
+        "z": 119
+      }
+    },
+    {
+      "folder": "Terrain",
+      "position_studs": {
+        "y": 13.49887466430664,
+        "x": 568,
+        "z": -180
+      },
+      "id": "FIELD_08",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 5.579926490783691,
+        "x": 118.5,
+        "z": 99
+      }
+    },
+    {
+      "folder": "Terrain",
+      "position_studs": {
+        "y": 11.850236892700195,
+        "x": 710.5,
+        "z": -125
+      },
+      "id": "FIELD_09",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 2.183767080307007,
+        "x": 88.5,
+        "z": 119
+      }
+    },
+    {
+      "folder": "Terrain",
+      "position_studs": {
+        "y": 12.9822416305542,
+        "x": 302,
+        "z": 150
+      },
+      "id": "FIELD_10",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 5.468335151672363,
+        "x": 106.5,
+        "z": 119
+      }
+    },
+    {
+      "folder": "Terrain",
+      "position_studs": {
+        "y": 13.096213340759277,
+        "x": 447,
+        "z": 155
+      },
+      "id": "FIELD_11",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 1.5344340801239014,
+        "x": 106.5,
+        "z": 99
+      }
+    },
+    {
+      "folder": "Terrain",
+      "position_studs": {
+        "y": 12.962026596069336,
+        "x": 591,
+        "z": 155
+      },
+      "id": "FIELD_12",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 3.5093133449554443,
+        "x": 94.5,
+        "z": 99
+      }
+    },
+    {
+      "folder": "Terrain",
+      "position_studs": {
+        "y": 12.736249923706055,
+        "x": 723,
+        "z": 155
+      },
+      "id": "FIELD_13",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 6.738343238830566,
+        "x": 88.5,
+        "z": 119
+      }
+    },
+    {
+      "folder": "Terrain",
+      "position_studs": {
+        "y": 11.97545337677002,
+        "x": -64.5,
+        "z": 227.5
+      },
+      "id": "FIELD_14",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 2.510348081588745,
+        "x": 88.5,
+        "z": 59
+      }
+    },
+    {
+      "folder": "Roads",
+      "position_studs": {
+        "y": 13.169015884399414,
+        "x": -50.890716552734375,
+        "z": 10.527623176574707
+      },
+      "id": "ROAD_MAIN_PROVISIONAL",
+      "status": "UNVERIFIED",
+      "yaw_degrees": -65.55609418207986,
+      "size_studs": {
+        "y": 17.44123649597168,
+        "x": 201.47036743164062,
+        "z": 465.90240478515625
+      }
+    },
+    {
+      "folder": "Roads",
+      "position_studs": {
+        "y": 10.749814987182617,
+        "x": -33.01634216308594,
+        "z": -45.021671295166016
+      },
+      "id": "SCHOOL_ACCESS",
+      "status": "UNVERIFIED",
+      "yaw_degrees": -98.27592415572917,
+      "size_studs": {
+        "y": 5.727311134338379,
+        "x": 121.99815368652344,
+        "z": 91.97784423828125
+      }
+    },
+    {
+      "folder": "Roads",
+      "position_studs": {
+        "y": 8.833099365234375,
+        "x": -139.94131469726562,
+        "z": -8.491422653198242
+      },
+      "id": "HOUSE_01_Lane",
+      "status": "UNVERIFIED",
+      "yaw_degrees": -171.352616689505,
+      "size_studs": {
+        "y": 3.6202211380004883,
+        "x": 6.000078201293945,
+        "z": 66.35926818847656
+      }
+    },
+    {
+      "folder": "Roads",
+      "position_studs": {
+        "y": 8.909967422485352,
+        "x": -121.61457824707031,
+        "z": -15.921699523925781
+      },
+      "id": "HOUSE_02_Lane",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 161.46401907332228,
+      "size_studs": {
+        "y": 4.127005577087402,
+        "x": 6.00014591217041,
+        "z": 84.82587432861328
+      }
+    },
+    {
+      "folder": "Roads",
+      "position_studs": {
+        "y": 10.274142265319824,
+        "x": -57.4217529296875,
+        "z": -1.7948894500732422
+      },
+      "id": "HOUSE_03_Lane",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 167.36094485552283,
+      "size_studs": {
+        "y": 3.2659640312194824,
+        "x": 6.000004768371582,
+        "z": 69.8951187133789
+      }
+    },
+    {
+      "folder": "Roads",
+      "position_studs": {
+        "y": 9.50089168548584,
+        "x": -142.62615966796875,
+        "z": 15.772624969482422
+      },
+      "id": "HOUSE_04_Lane",
+      "status": "UNVERIFIED",
+      "yaw_degrees": -137.17180925238995,
+      "size_studs": {
+        "y": 3.0268728733062744,
+        "x": 6.000001430511475,
+        "z": 23.047948837280273
+      }
+    },
+    {
+      "folder": "Roads",
+      "position_studs": {
+        "y": 9.58883285522461,
+        "x": -124.8267822265625,
+        "z": 14.689826965332031
+      },
+      "id": "HOUSE_05_Lane",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 132.46367789523012,
+      "size_studs": {
+        "y": 3.0590078830718994,
+        "x": 6.000012397766113,
+        "z": 28.186012268066406
+      }
+    },
+    {
+      "folder": "Roads",
+      "position_studs": {
+        "y": 11.084121704101562,
+        "x": -61.307979583740234,
+        "z": 25.596637725830078
+      },
+      "id": "HOUSE_06_Lane",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 150.0332740255774,
+      "size_studs": {
+        "y": 3.0009894371032715,
+        "x": 6.000010967254639,
+        "z": 15.38607120513916
+      }
+    },
+    {
+      "folder": "Roads",
+      "position_studs": {
+        "y": 10.123863220214844,
+        "x": -131.2145538330078,
+        "z": 29.805971145629883
+      },
+      "id": "HOUSE_07_Lane",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 33.10385735973329,
+      "size_studs": {
+        "y": 3.001836061477661,
+        "x": 6.000026226043701,
+        "z": 14.472708702087402
+      }
+    },
+    {
+      "folder": "Roads",
+      "position_studs": {
+        "y": 11.231429100036621,
+        "x": -76.15008544921875,
+        "z": 37.98272705078125
+      },
+      "id": "HOUSE_08_Lane",
+      "status": "UNVERIFIED",
+      "yaw_degrees": -61.783616778941735,
+      "size_studs": {
+        "y": 3.038382053375244,
+        "x": 6.000016212463379,
+        "z": 25.907470703125
+      }
+    },
+    {
+      "folder": "Roads",
+      "position_studs": {
+        "y": 12.07719612121582,
+        "x": -46.761531829833984,
+        "z": 45.49187469482422
+      },
+      "id": "HOUSE_09_Lane",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 53.50788637298748,
+      "size_studs": {
+        "y": 3.1158885955810547,
+        "x": 6.000001430511475,
+        "z": 46.00385665893555
+      }
+    },
+    {
+      "folder": "Roads",
+      "position_studs": {
+        "y": 10.99217700958252,
+        "x": -137.45602416992188,
+        "z": 57.15086364746094
+      },
+      "id": "HOUSE_10_Lane",
+      "status": "UNVERIFIED",
+      "yaw_degrees": -4.237220976625538,
+      "size_studs": {
+        "y": 3.4010071754455566,
+        "x": 6.0001373291015625,
+        "z": 67.12071228027344
+      }
+    },
+    {
+      "folder": "Roads",
+      "position_studs": {
+        "y": 11.898660659790039,
+        "x": -80.53633117675781,
+        "z": 65.76823425292969
+      },
+      "id": "HOUSE_11_Lane",
+      "status": "UNVERIFIED",
+      "yaw_degrees": -24.70655470919469,
+      "size_studs": {
+        "y": 3.4248764514923096,
+        "x": 6.000009536743164,
+        "z": 74.95230102539062
+      }
+    },
+    {
+      "folder": "Roads",
+      "position_studs": {
+        "y": 12.153090476989746,
+        "x": -58.071868896484375,
+        "z": 71.8127212524414
+      },
+      "id": "HOUSE_12_Lane",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 9.871694605534232,
+      "size_studs": {
+        "y": 4.290970802307129,
+        "x": 6.000067234039307,
+        "z": 81.43263244628906
+      }
+    },
+    {
+      "folder": "Roads",
+      "position_studs": {
+        "y": 12.007939338684082,
+        "x": 14.93875789642334,
+        "z": -7.97421407699585
+      },
+      "id": "HOUSE_13_Lane",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 151.89694578212874,
+      "size_studs": {
+        "y": 3.0422873497009277,
+        "x": 6.000003814697266,
+        "z": 64.03994750976562
+      }
+    },
+    {
+      "folder": "Roads",
+      "position_studs": {
+        "y": 13.643061637878418,
+        "x": 79.16853332519531,
+        "z": -5.073968887329102
+      },
+      "id": "HOUSE_14_Lane",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 167.11313193205643,
+      "size_studs": {
+        "y": 3.3512415885925293,
+        "x": 6.000068187713623,
+        "z": 82.8942642211914
+      }
+    },
+    {
+      "folder": "Roads",
+      "position_studs": {
+        "y": 14.528348922729492,
+        "x": 136.13595581054688,
+        "z": -3.5112838745117188
+      },
+      "id": "HOUSE_15_Lane",
+      "status": "UNVERIFIED",
+      "yaw_degrees": -162.72972142841735,
+      "size_studs": {
+        "y": 3.308291435241699,
+        "x": 6.000044822692871,
+        "z": 60.39262390136719
+      }
+    },
+    {
+      "folder": "Roads",
+      "position_studs": {
+        "y": 12.895282745361328,
+        "x": 16.0533504486084,
+        "z": 16.106321334838867
+      },
+      "id": "HOUSE_16_Lane",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 103.63358601238971,
+      "size_studs": {
+        "y": 3.0105819702148438,
+        "x": 6.000004291534424,
+        "z": 33.64434814453125
+      }
+    },
+    {
+      "folder": "Roads",
+      "position_studs": {
+        "y": 14.540937423706055,
+        "x": 73.66931915283203,
+        "z": 21.697607040405273
+      },
+      "id": "HOUSE_17_Lane",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 164.57906344809,
+      "size_studs": {
+        "y": 3.1079485416412354,
+        "x": 6.000006675720215,
+        "z": 28.22806739807129
+      }
+    },
+    {
+      "folder": "Roads",
+      "position_studs": {
+        "y": 15.518777847290039,
+        "x": 148.3670196533203,
+        "z": 21.479141235351562
+      },
+      "id": "HOUSE_18_Lane",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 136.27947235808446,
+      "size_studs": {
+        "y": 2.999999761581421,
+        "x": 6.000000476837158,
+        "z": 10.344842910766602
+      }
+    },
+    {
+      "folder": "Roads",
+      "position_studs": {
+        "y": 14.518414497375488,
+        "x": 51.287845611572266,
+        "z": 40.80541229248047
+      },
+      "id": "HOUSE_19_Lane",
+      "status": "UNVERIFIED",
+      "yaw_degrees": -72.76361032260078,
+      "size_studs": {
+        "y": 3.0583667755126953,
+        "x": 6.0000152587890625,
+        "z": 39.79895782470703
+      }
+    },
+    {
+      "folder": "Roads",
+      "position_studs": {
+        "y": 15.058586120605469,
+        "x": 73.35360717773438,
+        "z": 44.98685836791992
+      },
+      "id": "HOUSE_20_Lane",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 18.562148975249777,
+      "size_studs": {
+        "y": 3.0810599327087402,
+        "x": 6.000004768371582,
+        "z": 21.674121856689453
+      }
+    },
+    {
+      "folder": "Roads",
+      "position_studs": {
+        "y": 15.706677436828613,
+        "x": 145.07640075683594,
+        "z": 29.78666877746582
+      },
+      "id": "HOUSE_21_Lane",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0.9144291411758921,
+      "size_studs": {
+        "y": 3.000000476837158,
+        "x": 6.000000953674316,
+        "z": 10.176770210266113
+      }
+    },
+    {
+      "folder": "Roads",
+      "position_studs": {
+        "y": 15.535245895385742,
+        "x": 143.4867706298828,
+        "z": 59.22414016723633
+      },
+      "id": "HOUSE_22_Lane",
+      "status": "UNVERIFIED",
+      "yaw_degrees": -2.5318015014922213,
+      "size_studs": {
+        "y": 4.6644487380981445,
+        "x": 6.000123023986816,
+        "z": 69.23475646972656
+      }
+    },
+    {
+      "folder": "Roads",
+      "position_studs": {
+        "y": 11.70846939086914,
+        "x": 435.94091796875,
+        "z": -17.800045013427734
+      },
+      "id": "ROAD_HOME_ACCESS",
+      "status": "UNVERIFIED",
+      "yaw_degrees": -30.2564368721196,
+      "size_studs": {
+        "y": 9.539363861083984,
+        "x": 395.9693603515625,
+        "z": 276.132568359375
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 20.942703247070312,
+        "x": 35.298973083496094,
+        "z": 215.52757263183594
+      },
+      "id": "TREE_001",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 22.23001480102539,
+        "x": 19.582599639892578,
+        "z": 15.10869312286377
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 29.358606338500977,
+        "x": -132.98133850097656,
+        "z": 188.6861114501953
+      },
+      "id": "TREE_002",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 33.51655578613281,
+        "x": 17.072179794311523,
+        "z": 21.25006675720215
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 24.619979858398438,
+        "x": 706.1510009765625,
+        "z": -70.35569763183594
+      },
+      "id": "TREE_003",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 25.902400970458984,
+        "x": 16.033546447753906,
+        "z": 16.157878875732422
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 25.068832397460938,
+        "x": 302.5539245605469,
+        "z": 363.5774841308594
+      },
+      "id": "TREE_004",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 25.52322006225586,
+        "x": 14.303868293762207,
+        "z": 14.980290412902832
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 24.345970153808594,
+        "x": 525.1970825195312,
+        "z": -86.3493423461914
+      },
+      "id": "TREE_005",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 31.89702606201172,
+        "x": 16.39239501953125,
+        "z": 15.635478019714355
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 28.145092010498047,
+        "x": 739.1631469726562,
+        "z": 381.9938049316406
+      },
+      "id": "TREE_006",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 33.26219177246094,
+        "x": 17.352249145507812,
+        "z": 17.409740447998047
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 31.728118896484375,
+        "x": 453.2922668457031,
+        "z": -276.5301208496094
+      },
+      "id": "TREE_007",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 29.900169372558594,
+        "x": 18.6442813873291,
+        "z": 16.72249984741211
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 26.845706939697266,
+        "x": 695.3091430664062,
+        "z": -195.01853942871094
+      },
+      "id": "TREE_008",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 30.000444412231445,
+        "x": 16.844837188720703,
+        "z": 15.966416358947754
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 24.423120498657227,
+        "x": -320.4108581542969,
+        "z": 167.07215881347656
+      },
+      "id": "TREE_009",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 24.542362213134766,
+        "x": 16.793954849243164,
+        "z": 18.186859130859375
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 22.560039520263672,
+        "x": 706.1710815429688,
+        "z": 336.7138977050781
+      },
+      "id": "TREE_010",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 25.83217430114746,
+        "x": 19.296245574951172,
+        "z": 19.62875747680664
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 24.091754913330078,
+        "x": -348.2178039550781,
+        "z": 0.8438342213630676
+      },
+      "id": "TREE_011",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 22.052400588989258,
+        "x": 13.162551879882812,
+        "z": 16.273958206176758
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 26.511810302734375,
+        "x": 6.288973808288574,
+        "z": -95.74884033203125
+      },
+      "id": "TREE_012",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 32.83967590332031,
+        "x": 14.714653015136719,
+        "z": 14.348146438598633
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 22.579471588134766,
+        "x": 642.1478881835938,
+        "z": 321.7289123535156
+      },
+      "id": "TREE_013",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 23.733278274536133,
+        "x": 16.580625534057617,
+        "z": 14.185453414916992
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 24.899333953857422,
+        "x": 205.5940704345703,
+        "z": 152.16546630859375
+      },
+      "id": "TREE_014",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 24.385562896728516,
+        "x": 17.91423797607422,
+        "z": 17.34828758239746
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 21.886104583740234,
+        "x": 721.76904296875,
+        "z": -297.8768310546875
+      },
+      "id": "TREE_015",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 21.35086441040039,
+        "x": 18.969167709350586,
+        "z": 15.08918571472168
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 28.808609008789062,
+        "x": -32.57552719116211,
+        "z": 390.3110046386719
+      },
+      "id": "TREE_016",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 29.77494239807129,
+        "x": 14.75046157836914,
+        "z": 18.204322814941406
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 25.75782012939453,
+        "x": -289.3778991699219,
+        "z": 196.5172119140625
+      },
+      "id": "TREE_017",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 28.634613037109375,
+        "x": 12.944757461547852,
+        "z": 16.020071029663086
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 28.927326202392578,
+        "x": 284.46527099609375,
+        "z": 76.3143081665039
+      },
+      "id": "TREE_018",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 28.762351989746094,
+        "x": 16.33361053466797,
+        "z": 19.06024932861328
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 52.61750411987305,
+        "x": -396.9939270019531,
+        "z": -194.0659637451172
+      },
+      "id": "TREE_019",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 22.594430923461914,
+        "x": 14.17216968536377,
+        "z": 18.12183380126953
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 67.14698791503906,
+        "x": -343.4844055175781,
+        "z": -181.89773559570312
+      },
+      "id": "TREE_020",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 22.718013763427734,
+        "x": 14.769369125366211,
+        "z": 18.225799560546875
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 26.374950408935547,
+        "x": 289.41229248046875,
+        "z": 377.8249816894531
+      },
+      "id": "TREE_021",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 27.504976272583008,
+        "x": 13.904644012451172,
+        "z": 14.578636169433594
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 23.250368118286133,
+        "x": 339.98675537109375,
+        "z": -148.28976440429688
+      },
+      "id": "TREE_022",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 24.20721435546875,
+        "x": 16.948665618896484,
+        "z": 21.925636291503906
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 29.108095169067383,
+        "x": 219.64309692382812,
+        "z": 79.5523681640625
+      },
+      "id": "TREE_023",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 26.99654769897461,
+        "x": 19.469646453857422,
+        "z": 16.059921264648438
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 18.779098510742188,
+        "x": 609.7891845703125,
+        "z": -96.39088439941406
+      },
+      "id": "TREE_024",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 18.074493408203125,
+        "x": 13.406545639038086,
+        "z": 14.919193267822266
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 28.317514419555664,
+        "x": 178.28172302246094,
+        "z": -39.029579162597656
+      },
+      "id": "TREE_025",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 29.947063446044922,
+        "x": 14.750354766845703,
+        "z": 13.177702903747559
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 26.21465301513672,
+        "x": -41.92018508911133,
+        "z": 367.6550598144531
+      },
+      "id": "TREE_026",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 24.987396240234375,
+        "x": 17.349502563476562,
+        "z": 15.190919876098633
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 70.73810577392578,
+        "x": -351.4993591308594,
+        "z": -187.1260223388672
+      },
+      "id": "TREE_027",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 27.797752380371094,
+        "x": 20.612611770629883,
+        "z": 18.94573974609375
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 27.649581909179688,
+        "x": 728.3775634765625,
+        "z": -36.88019943237305
+      },
+      "id": "TREE_028",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 29.371068954467773,
+        "x": 19.187532424926758,
+        "z": 14.910619735717773
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 24.829933166503906,
+        "x": 347.5290832519531,
+        "z": -373.9869689941406
+      },
+      "id": "TREE_029",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 26.201160430908203,
+        "x": 15.36581802368164,
+        "z": 16.28726577758789
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 30.85158920288086,
+        "x": 199.67929077148438,
+        "z": 60.82659149169922
+      },
+      "id": "TREE_030",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 29.75,
+        "x": 11.960601806640625,
+        "z": 17.71181869506836
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 23.55855369567871,
+        "x": 218.8554229736328,
+        "z": 377.47003173828125
+      },
+      "id": "TREE_031",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 24.277935028076172,
+        "x": 17.015907287597656,
+        "z": 11.72488784790039
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 23.50600814819336,
+        "x": -15.853971481323242,
+        "z": 374.1379699707031
+      },
+      "id": "TREE_032",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 20.41116714477539,
+        "x": 12.553502082824707,
+        "z": 17.816162109375
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 26.97890853881836,
+        "x": 25.404300689697266,
+        "z": 153.62474060058594
+      },
+      "id": "TREE_033",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 28.8466739654541,
+        "x": 16.826181411743164,
+        "z": 17.845186233520508
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 26.447851181030273,
+        "x": 156.63685607910156,
+        "z": -147.2062225341797
+      },
+      "id": "TREE_034",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 30.565074920654297,
+        "x": 16.435209274291992,
+        "z": 13.254546165466309
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 65.31069946289062,
+        "x": -373.60528564453125,
+        "z": -190.338623046875
+      },
+      "id": "TREE_035",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 26.512083053588867,
+        "x": 15.77633285522461,
+        "z": 17.567546844482422
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 28.105709075927734,
+        "x": -204.8905792236328,
+        "z": 358.2737731933594
+      },
+      "id": "TREE_036",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 26.959213256835938,
+        "x": 19.056365966796875,
+        "z": 21.627948760986328
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 60.659603118896484,
+        "x": -335.2345275878906,
+        "z": -171.4175262451172
+      },
+      "id": "TREE_037",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 26.928821563720703,
+        "x": 18.53863525390625,
+        "z": 17.94512367248535
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 25.985851287841797,
+        "x": 180.25656127929688,
+        "z": -14.920899391174316
+      },
+      "id": "TREE_038",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 23.217212677001953,
+        "x": 17.648902893066406,
+        "z": 18.878215789794922
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 29.428691864013672,
+        "x": 744.2374267578125,
+        "z": 56.48318099975586
+      },
+      "id": "TREE_039",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 26.828256607055664,
+        "x": 17.249019622802734,
+        "z": 16.720348358154297
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 36.337074279785156,
+        "x": -262.7938232421875,
+        "z": -144.64146423339844
+      },
+      "id": "TREE_040",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 26.04132080078125,
+        "x": 14.073394775390625,
+        "z": 17.470413208007812
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 23.076688766479492,
+        "x": 635.2630004882812,
+        "z": -102.64244842529297
+      },
+      "id": "TREE_041",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 25.80388641357422,
+        "x": 19.89159393310547,
+        "z": 13.862345695495605
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 22.02167320251465,
+        "x": 753.336669921875,
+        "z": -380.944091796875
+      },
+      "id": "TREE_042",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 26.132312774658203,
+        "x": 17.438133239746094,
+        "z": 16.05599594116211
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 29.621999740600586,
+        "x": 543.707763671875,
+        "z": 384.8358459472656
+      },
+      "id": "TREE_043",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 29.904796600341797,
+        "x": 13.165929794311523,
+        "z": 16.68524932861328
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 30.979808807373047,
+        "x": 399.25811767578125,
+        "z": -273.29681396484375
+      },
+      "id": "TREE_044",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 29.66651153564453,
+        "x": 18.676179885864258,
+        "z": 18.12234115600586
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 23.674589157104492,
+        "x": -388.86505126953125,
+        "z": 348.6878356933594
+      },
+      "id": "TREE_045",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 26.603824615478516,
+        "x": 13.650391578674316,
+        "z": 16.84355354309082
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 35.527320861816406,
+        "x": -168.35531616210938,
+        "z": -218.37179565429688
+      },
+      "id": "TREE_046",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 25.38459587097168,
+        "x": 19.703401565551758,
+        "z": 17.439517974853516
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 21.963802337646484,
+        "x": 370.8235168457031,
+        "z": 247.6592254638672
+      },
+      "id": "TREE_047",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 21.05098533630371,
+        "x": 18.264535903930664,
+        "z": 17.191495895385742
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 25.570026397705078,
+        "x": 131.62432861328125,
+        "z": 192.71810913085938
+      },
+      "id": "TREE_048",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 30.923919677734375,
+        "x": 15.95596981048584,
+        "z": 19.467037200927734
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 19.689228057861328,
+        "x": 505.7247314453125,
+        "z": -118.74545288085938
+      },
+      "id": "TREE_049",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 20.72614860534668,
+        "x": 17.545475006103516,
+        "z": 13.179754257202148
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 23.063976287841797,
+        "x": 579.3229370117188,
+        "z": -106.66743469238281
+      },
+      "id": "TREE_050",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 27.20218849182129,
+        "x": 15.636649131774902,
+        "z": 19.802669525146484
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 23.016672134399414,
+        "x": 433.8924255371094,
+        "z": -108.85308074951172
+      },
+      "id": "TREE_051",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 28.07625961303711,
+        "x": 16.089794158935547,
+        "z": 20.309846878051758
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 26.64291000366211,
+        "x": 285.7004699707031,
+        "z": -66.27661895751953
+      },
+      "id": "TREE_052",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 31.804231643676758,
+        "x": 21.38370704650879,
+        "z": 14.853647232055664
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 28.79372215270996,
+        "x": -370.9203796386719,
+        "z": 95.3337173461914
+      },
+      "id": "TREE_053",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 27.78912353515625,
+        "x": 15.631495475769043,
+        "z": 18.018651962280273
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 24.20012664794922,
+        "x": 18.622262954711914,
+        "z": -146.78402709960938
+      },
+      "id": "TREE_054",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 26.206424713134766,
+        "x": 16.448558807373047,
+        "z": 16.07476043701172
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 26.397037506103516,
+        "x": 343.27264404296875,
+        "z": -220.298583984375
+      },
+      "id": "TREE_055",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 24.37077522277832,
+        "x": 20.950963973999023,
+        "z": 15.811020851135254
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 26.2249698638916,
+        "x": 171.20211791992188,
+        "z": 180.81214904785156
+      },
+      "id": "TREE_056",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 30.94387435913086,
+        "x": 15.218966484069824,
+        "z": 17.012075424194336
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 65.97921752929688,
+        "x": -411.26055908203125,
+        "z": -230.79151916503906
+      },
+      "id": "TREE_057",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 32.601173400878906,
+        "x": 14.845181465148926,
+        "z": 16.391124725341797
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 25.545944213867188,
+        "x": 23.56627082824707,
+        "z": 193.45989990234375
+      },
+      "id": "TREE_058",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 29.2606258392334,
+        "x": 17.830373764038086,
+        "z": 18.967117309570312
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 24.358261108398438,
+        "x": 626.18603515625,
+        "z": -357.6497802734375
+      },
+      "id": "TREE_059",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 25.437702178955078,
+        "x": 15.396134376525879,
+        "z": 21.209428787231445
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 41.05494689941406,
+        "x": -303.86602783203125,
+        "z": -144.7735137939453
+      },
+      "id": "TREE_060",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 27.50788116455078,
+        "x": 20.440170288085938,
+        "z": 15.061266899108887
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 27.32320213317871,
+        "x": 402.998779296875,
+        "z": 40.68848419189453
+      },
+      "id": "TREE_061",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 32.27632522583008,
+        "x": 21.30142593383789,
+        "z": 17.669109344482422
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 22.398056030273438,
+        "x": 314.2843933105469,
+        "z": 259.6199035644531
+      },
+      "id": "TREE_062",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 24.74664878845215,
+        "x": 19.552522659301758,
+        "z": 13.091133117675781
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 24.39678192138672,
+        "x": 561.1817626953125,
+        "z": 332.1206970214844
+      },
+      "id": "TREE_063",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 22.37274742126465,
+        "x": 15.27595329284668,
+        "z": 19.578102111816406
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 28.97188949584961,
+        "x": 484.61614990234375,
+        "z": -203.3172149658203
+      },
+      "id": "TREE_064",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 28.47475814819336,
+        "x": 13.836844444274902,
+        "z": 13.632524490356445
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 24.476055145263672,
+        "x": 67.78466033935547,
+        "z": 374.1999206542969
+      },
+      "id": "TREE_065",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 25.51494789123535,
+        "x": 15.77410888671875,
+        "z": 19.806812286376953
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 22.666484832763672,
+        "x": 526.390869140625,
+        "z": 227.59840393066406
+      },
+      "id": "TREE_066",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 20.951440811157227,
+        "x": 16.04814338684082,
+        "z": 15.690594673156738
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 23.799633026123047,
+        "x": 741.4891357421875,
+        "z": 346.06915283203125
+      },
+      "id": "TREE_067",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 28.470218658447266,
+        "x": 18.50507354736328,
+        "z": 15.474054336547852
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 72.7607421875,
+        "x": -234.12594604492188,
+        "z": -244.9609375
+      },
+      "id": "TREE_068",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 28.06572723388672,
+        "x": 12.526633262634277,
+        "z": 18.165712356567383
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 25.16075325012207,
+        "x": -343.7457275390625,
+        "z": 6.314659118652344
+      },
+      "id": "TREE_069",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 24.16881561279297,
+        "x": 19.792922973632812,
+        "z": 14.135150909423828
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 25.03581428527832,
+        "x": -191.42584228515625,
+        "z": 94.24091339111328
+      },
+      "id": "TREE_070",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 25.243854522705078,
+        "x": 14.971467971801758,
+        "z": 16.374738693237305
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 25.19190216064453,
+        "x": -157.3511962890625,
+        "z": -118.65853881835938
+      },
+      "id": "TREE_071",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 30.71070671081543,
+        "x": 16.613826751708984,
+        "z": 16.0716609954834
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 24.625568389892578,
+        "x": 671.49462890625,
+        "z": -197.41354370117188
+      },
+      "id": "TREE_072",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 24.9036865234375,
+        "x": 16.798736572265625,
+        "z": 13.716934204101562
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 53.45219421386719,
+        "x": -428.628662109375,
+        "z": -288.2395324707031
+      },
+      "id": "TREE_073",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 31.747901916503906,
+        "x": 19.127609252929688,
+        "z": 18.263761520385742
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 26.169261932373047,
+        "x": -266.22686767578125,
+        "z": 226.65882873535156
+      },
+      "id": "TREE_074",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 29.68117904663086,
+        "x": 17.8251953125,
+        "z": 17.325634002685547
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 24.364395141601562,
+        "x": -427.4927062988281,
+        "z": 202.6668243408203
+      },
+      "id": "TREE_075",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 29.685644149780273,
+        "x": 16.237503051757812,
+        "z": 17.23118019104004
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 24.582002639770508,
+        "x": 322.09234619140625,
+        "z": -325.3775329589844
+      },
+      "id": "TREE_076",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 23.35309600830078,
+        "x": 18.44939422607422,
+        "z": 19.384296417236328
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 23.408451080322266,
+        "x": 303.4560241699219,
+        "z": -145.08937072753906
+      },
+      "id": "TREE_077",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 24.69681739807129,
+        "x": 16.84420394897461,
+        "z": 17.64278793334961
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 25.642993927001953,
+        "x": 660.7059326171875,
+        "z": 193.35577392578125
+      },
+      "id": "TREE_078",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 29.876014709472656,
+        "x": 16.27944564819336,
+        "z": 16.153453826904297
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 29.706995010375977,
+        "x": 219.35098266601562,
+        "z": 91.46873474121094
+      },
+      "id": "TREE_079",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 28.636428833007812,
+        "x": 16.987144470214844,
+        "z": 21.812366485595703
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 31.208213806152344,
+        "x": 405.79193115234375,
+        "z": -322.5913391113281
+      },
+      "id": "TREE_080",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 32.05035400390625,
+        "x": 17.653217315673828,
+        "z": 18.733781814575195
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 23.806640625,
+        "x": 255.16629028320312,
+        "z": 230.9796600341797
+      },
+      "id": "TREE_081",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 29.56650161743164,
+        "x": 15.392244338989258,
+        "z": 16.705028533935547
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 21.166555404663086,
+        "x": 0.5575656890869141,
+        "z": 196.6537628173828
+      },
+      "id": "TREE_082",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 19.91616439819336,
+        "x": 13.7678804397583,
+        "z": 13.722091674804688
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 22.23101806640625,
+        "x": 576.0449829101562,
+        "z": -39.609642028808594
+      },
+      "id": "TREE_083",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 25.88240623474121,
+        "x": 14.675572395324707,
+        "z": 18.755027770996094
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 23.197786331176758,
+        "x": -225.95297241210938,
+        "z": 36.55744934082031
+      },
+      "id": "TREE_084",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 24.373367309570312,
+        "x": 18.39677619934082,
+        "z": 15.892677307128906
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 27.539688110351562,
+        "x": 646.2325439453125,
+        "z": 138.01463317871094
+      },
+      "id": "TREE_085",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 28.500850677490234,
+        "x": 13.786694526672363,
+        "z": 18.752853393554688
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 24.234167098999023,
+        "x": 732.8046875,
+        "z": 226.09683227539062
+      },
+      "id": "TREE_086",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 31.380226135253906,
+        "x": 17.664440155029297,
+        "z": 17.330867767333984
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 23.346057891845703,
+        "x": 690.538818359375,
+        "z": -213.67520141601562
+      },
+      "id": "TREE_087",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 22.172897338867188,
+        "x": 17.09995460510254,
+        "z": 16.2217960357666
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 27.71872329711914,
+        "x": 507.64276123046875,
+        "z": 366.4362487792969
+      },
+      "id": "TREE_088",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 25.724754333496094,
+        "x": 20.353689193725586,
+        "z": 17.765981674194336
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 26.49875831604004,
+        "x": 612.1775512695312,
+        "z": -58.10364532470703
+      },
+      "id": "TREE_089",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 33.3482666015625,
+        "x": 19.699432373046875,
+        "z": 14.968135833740234
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 25.74341583251953,
+        "x": 735.9854736328125,
+        "z": -71.99967193603516
+      },
+      "id": "TREE_090",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 27.419605255126953,
+        "x": 14.013635635375977,
+        "z": 15.479113578796387
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 65.7282485961914,
+        "x": -226.132568359375,
+        "z": -254.46871948242188
+      },
+      "id": "TREE_091",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 22.342144012451172,
+        "x": 15.473037719726562,
+        "z": 21.699758529663086
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 23.803401947021484,
+        "x": 154.8367462158203,
+        "z": 165.19268798828125
+      },
+      "id": "TREE_092",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 24.508275985717773,
+        "x": 18.844274520874023,
+        "z": 13.813847541809082
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 27.71250343322754,
+        "x": 565.2738647460938,
+        "z": 236.19921875
+      },
+      "id": "TREE_093",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 32.30190658569336,
+        "x": 18.327253341674805,
+        "z": 15.920331954956055
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 23.801738739013672,
+        "x": 750.9340209960938,
+        "z": -357.3306579589844
+      },
+      "id": "TREE_094",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 29.014923095703125,
+        "x": 18.950122833251953,
+        "z": 14.800167083740234
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 24.08685302734375,
+        "x": 483.94586181640625,
+        "z": -130.1075897216797
+      },
+      "id": "TREE_095",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 28.221302032470703,
+        "x": 16.856201171875,
+        "z": 17.47797393798828
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 25.876571655273438,
+        "x": 460.8720703125,
+        "z": 237.73239135742188
+      },
+      "id": "TREE_096",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 26.664947509765625,
+        "x": 17.74244499206543,
+        "z": 18.425352096557617
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 25.58390235900879,
+        "x": -395.41229248046875,
+        "z": 165.1234893798828
+      },
+      "id": "TREE_097",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 27.142581939697266,
+        "x": 15.303442001342773,
+        "z": 14.001668930053711
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 28.707870483398438,
+        "x": -336.0628356933594,
+        "z": 24.510847091674805
+      },
+      "id": "TREE_098",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 30.446556091308594,
+        "x": 18.76455307006836,
+        "z": 11.998804092407227
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 25.326189041137695,
+        "x": 478.1300964355469,
+        "z": 101.96269226074219
+      },
+      "id": "TREE_099",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 25.652809143066406,
+        "x": 20.098491668701172,
+        "z": 19.161705017089844
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 28.311481475830078,
+        "x": 76.29273223876953,
+        "z": 148.5131378173828
+      },
+      "id": "TREE_100",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 30.67121124267578,
+        "x": 20.962358474731445,
+        "z": 17.739809036254883
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 24.79141616821289,
+        "x": 354.4530029296875,
+        "z": 79.46327209472656
+      },
+      "id": "TREE_101",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 23.227983474731445,
+        "x": 18.404516220092773,
+        "z": 13.652522087097168
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 21.23556900024414,
+        "x": 261.6463317871094,
+        "z": 262.05718994140625
+      },
+      "id": "TREE_102",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 25.28859519958496,
+        "x": 18.900753021240234,
+        "z": 16.27877426147461
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 21.597923278808594,
+        "x": -424.07421875,
+        "z": 239.01571655273438
+      },
+      "id": "TREE_103",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 27.317119598388672,
+        "x": 20.304580688476562,
+        "z": 16.264026641845703
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 34.50150680541992,
+        "x": -310.7557678222656,
+        "z": -135.24508666992188
+      },
+      "id": "TREE_104",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 21.2745418548584,
+        "x": 16.965303421020508,
+        "z": 18.09250259399414
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 20.865333557128906,
+        "x": -257.1949462890625,
+        "z": -38.87736892700195
+      },
+      "id": "TREE_105",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 23.056842803955078,
+        "x": 17.60594940185547,
+        "z": 16.769500732421875
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 23.401548385620117,
+        "x": 605.1214599609375,
+        "z": -375.5559387207031
+      },
+      "id": "TREE_106",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 23.94310760498047,
+        "x": 18.76068878173828,
+        "z": 16.591758728027344
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 25.23345184326172,
+        "x": 676.1261596679688,
+        "z": 242.1008758544922
+      },
+      "id": "TREE_107",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 32.489845275878906,
+        "x": 19.584230422973633,
+        "z": 18.032060623168945
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 26.00480842590332,
+        "x": -100.09737396240234,
+        "z": -374.0622863769531
+      },
+      "id": "TREE_108",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 26.150585174560547,
+        "x": 20.218151092529297,
+        "z": 19.091625213623047
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 27.30902862548828,
+        "x": -211.4395751953125,
+        "z": 328.7622985839844
+      },
+      "id": "TREE_109",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 26.82126235961914,
+        "x": 15.585714340209961,
+        "z": 19.181570053100586
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 27.79576873779297,
+        "x": 560.1372680664062,
+        "z": -314.02008056640625
+      },
+      "id": "TREE_110",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 25.61469078063965,
+        "x": 17.44892120361328,
+        "z": 18.098508834838867
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 50.46814727783203,
+        "x": -366.93609619140625,
+        "z": -169.1861572265625
+      },
+      "id": "TREE_111",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 22.283355712890625,
+        "x": 15.565444946289062,
+        "z": 14.134815216064453
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 24.151840209960938,
+        "x": 337.5995178222656,
+        "z": -361.3290710449219
+      },
+      "id": "TREE_112",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 24.396333694458008,
+        "x": 16.070171356201172,
+        "z": 18.70180892944336
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 22.049816131591797,
+        "x": -143.88510131835938,
+        "z": 239.42645263671875
+      },
+      "id": "TREE_113",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 19.019800186157227,
+        "x": 19.100984573364258,
+        "z": 17.10118865966797
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 23.670978546142578,
+        "x": 262.6933288574219,
+        "z": -76.4111557006836
+      },
+      "id": "TREE_114",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 25.254985809326172,
+        "x": 16.395957946777344,
+        "z": 17.498428344726562
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 40.614131927490234,
+        "x": -202.4230194091797,
+        "z": -338.0171203613281
+      },
+      "id": "TREE_115",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 28.473342895507812,
+        "x": 17.580711364746094,
+        "z": 17.485191345214844
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 31.392581939697266,
+        "x": -389.2506103515625,
+        "z": -126.04068756103516
+      },
+      "id": "TREE_116",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 28.297391891479492,
+        "x": 13.993120193481445,
+        "z": 17.6761474609375
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 27.73031234741211,
+        "x": -7.463335990905762,
+        "z": 179.70452880859375
+      },
+      "id": "TREE_117",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 31.836122512817383,
+        "x": 16.23053741455078,
+        "z": 18.39435577392578
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 26.208189010620117,
+        "x": -226.42066955566406,
+        "z": 108.44097137451172
+      },
+      "id": "TREE_118",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 26.627761840820312,
+        "x": 18.350509643554688,
+        "z": 15.168764114379883
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 30.218996047973633,
+        "x": -355.1727294921875,
+        "z": 117.69322204589844
+      },
+      "id": "TREE_119",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 32.376708984375,
+        "x": 20.164031982421875,
+        "z": 19.39105224609375
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 25.793291091918945,
+        "x": -354.06201171875,
+        "z": 44.11130142211914
+      },
+      "id": "TREE_120",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 22.74752426147461,
+        "x": 16.854095458984375,
+        "z": 13.065105438232422
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 76.55614471435547,
+        "x": -236.7855682373047,
+        "z": -247.45494079589844
+      },
+      "id": "TREE_121",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 29.67093276977539,
+        "x": 15.200559616088867,
+        "z": 14.654743194580078
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 29.39080810546875,
+        "x": 486.83843994140625,
+        "z": -373.75323486328125
+      },
+      "id": "TREE_122",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 32.59111022949219,
+        "x": 15.24888801574707,
+        "z": 20.80992317199707
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 27.030475616455078,
+        "x": -250.74024963378906,
+        "z": 58.70807647705078
+      },
+      "id": "TREE_123",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 29.487770080566406,
+        "x": 16.46417236328125,
+        "z": 19.49279022216797
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 26.450437545776367,
+        "x": -376.0089111328125,
+        "z": 181.27496337890625
+      },
+      "id": "TREE_124",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 30.401203155517578,
+        "x": 14.341201782226562,
+        "z": 13.5487060546875
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 25.510440826416016,
+        "x": 422.3905334472656,
+        "z": 214.15171813964844
+      },
+      "id": "TREE_125",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 26.414020538330078,
+        "x": 21.566707611083984,
+        "z": 20.702810287475586
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 22.21434783935547,
+        "x": 692.6444091796875,
+        "z": -353.5446472167969
+      },
+      "id": "TREE_126",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 24.069276809692383,
+        "x": 19.017303466796875,
+        "z": 20.436809539794922
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 23.656030654907227,
+        "x": 658.4102783203125,
+        "z": -276.6272888183594
+      },
+      "id": "TREE_127",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 21.36835479736328,
+        "x": 19.20917510986328,
+        "z": 15.129100799560547
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 19.0833740234375,
+        "x": 733.2047119140625,
+        "z": -375.91448974609375
+      },
+      "id": "TREE_128",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 19.862592697143555,
+        "x": 15.84086799621582,
+        "z": 17.884811401367188
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 32.38230514526367,
+        "x": 759.7623901367188,
+        "z": 77.42328643798828
+      },
+      "id": "TREE_129",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 32.82099914550781,
+        "x": 22.258087158203125,
+        "z": 16.618206024169922
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 23.587873458862305,
+        "x": 262.7362976074219,
+        "z": -360.6351318359375
+      },
+      "id": "TREE_130",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 26.638164520263672,
+        "x": 14.690999031066895,
+        "z": 15.564634323120117
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 27.866914749145508,
+        "x": 645.4083251953125,
+        "z": 153.13626098632812
+      },
+      "id": "TREE_131",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 30.240982055664062,
+        "x": 19.750568389892578,
+        "z": 16.56478500366211
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 28.557159423828125,
+        "x": 696.5009155273438,
+        "z": 88.1373062133789
+      },
+      "id": "TREE_132",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 26.87939453125,
+        "x": 15.861361503601074,
+        "z": 20.173038482666016
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 25.157466888427734,
+        "x": 179.74851989746094,
+        "z": -211.4649200439453
+      },
+      "id": "TREE_133",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 27.295177459716797,
+        "x": 18.753896713256836,
+        "z": 16.129384994506836
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 29.83521270751953,
+        "x": 318.9051513671875,
+        "z": -300.6065979003906
+      },
+      "id": "TREE_134",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 32.38008117675781,
+        "x": 13.348861694335938,
+        "z": 17.439254760742188
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 26.041656494140625,
+        "x": 342.31298828125,
+        "z": -10.817763328552246
+      },
+      "id": "TREE_135",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 30.448135375976562,
+        "x": 17.04711151123047,
+        "z": 16.538497924804688
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 30.30579376220703,
+        "x": 569.5638427734375,
+        "z": -309.0365905761719
+      },
+      "id": "TREE_136",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 31.031227111816406,
+        "x": 19.427501678466797,
+        "z": 14.802709579467773
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 9.396101951599121,
+        "x": -402,
+        "z": 258.12841796875
+      },
+      "id": "BANK_BUSH_01",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 11.013286590576172,
+        "x": -384,
+        "z": 327.45843505859375
+      },
+      "id": "BANK_BUSH_02",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 10.193832397460938,
+        "x": -366,
+        "z": 252.92942810058594
+      },
+      "id": "BANK_BUSH_03",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 11.72407054901123,
+        "x": -348,
+        "z": 322.58319091796875
+      },
+      "id": "BANK_BUSH_04",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 11.128682136535645,
+        "x": -330,
+        "z": 248.45840454101562
+      },
+      "id": "BANK_BUSH_05",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 12.620948791503906,
+        "x": -312,
+        "z": 318.5902099609375
+      },
+      "id": "BANK_BUSH_06",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 12.074151992797852,
+        "x": -294,
+        "z": 245.0093994140625
+      },
+      "id": "BANK_BUSH_07",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 13.566322326660156,
+        "x": -276,
+        "z": 315.7420654296875
+      },
+      "id": "BANK_BUSH_08",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 12.919278144836426,
+        "x": -258,
+        "z": 242.80917358398438
+      },
+      "id": "BANK_BUSH_09",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 14.419281005859375,
+        "x": -240,
+        "z": 314.2261047363281
+      },
+      "id": "BANK_BUSH_10",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 13.576865196228027,
+        "x": -222,
+        "z": 242.00244140625
+      },
+      "id": "BANK_BUSH_11",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 15.057559967041016,
+        "x": -204,
+        "z": 314.1419372558594
+      },
+      "id": "BANK_BUSH_12",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 13.9830961227417,
+        "x": -186,
+        "z": 242.6422576904297
+      },
+      "id": "BANK_BUSH_13",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 15.394163131713867,
+        "x": -168,
+        "z": 315.4951477050781
+      },
+      "id": "BANK_BUSH_14",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 14.09495735168457,
+        "x": -150,
+        "z": 244.6865234375
+      },
+      "id": "BANK_BUSH_15",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 15.388627052307129,
+        "x": -132,
+        "z": 318.19671630859375
+      },
+      "id": "BANK_BUSH_16",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 13.89164924621582,
+        "x": -114,
+        "z": 248.00082397460938
+      },
+      "id": "BANK_BUSH_17",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 15.053034782409668,
+        "x": -96,
+        "z": 322.06903076171875
+      },
+      "id": "BANK_BUSH_18",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 13.381756782531738,
+        "x": -78,
+        "z": 252.36720275878906
+      },
+      "id": "BANK_BUSH_19",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 14.451181411743164,
+        "x": -60,
+        "z": 326.857421875
+      },
+      "id": "BANK_BUSH_20",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 12.6123046875,
+        "x": -42,
+        "z": 257.4985656738281
+      },
+      "id": "BANK_BUSH_21",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 13.68852710723877,
+        "x": -24,
+        "z": 332.24700927734375
+      },
+      "id": "BANK_BUSH_22",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 11.672514915466309,
+        "x": -6,
+        "z": 263.05743408203125
+      },
+      "id": "BANK_BUSH_23",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 12.892568588256836,
+        "x": 12,
+        "z": 337.8833923339844
+      },
+      "id": "BANK_BUSH_24",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 10.68636417388916,
+        "x": 30,
+        "z": 268.67828369140625
+      },
+      "id": "BANK_BUSH_25",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 12.187603950500488,
+        "x": 48,
+        "z": 343.39593505859375
+      },
+      "id": "BANK_BUSH_26",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 9.793352127075195,
+        "x": 66,
+        "z": 273.99151611328125
+      },
+      "id": "BANK_BUSH_27",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 11.671536445617676,
+        "x": 84,
+        "z": 348.4221496582031
+      },
+      "id": "BANK_BUSH_28",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 9.122983932495117,
+        "x": 102,
+        "z": 278.647705078125
+      },
+      "id": "BANK_BUSH_29",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 11.402313232421875,
+        "x": 120,
+        "z": 352.6314697265625
+      },
+      "id": "BANK_BUSH_30",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 8.77139663696289,
+        "x": 138,
+        "z": 282.3406677246094
+      },
+      "id": "BANK_BUSH_31",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 11.397207260131836,
+        "x": 156,
+        "z": 355.7471008300781
+      },
+      "id": "BANK_BUSH_32",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 8.786717414855957,
+        "x": 174,
+        "z": 284.82757568359375
+      },
+      "id": "BANK_BUSH_33",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 11.641925811767578,
+        "x": 192,
+        "z": 357.564208984375
+      },
+      "id": "BANK_BUSH_34",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 9.164932250976562,
+        "x": 210,
+        "z": 285.94488525390625
+      },
+      "id": "BANK_BUSH_35",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 12.102327346801758,
+        "x": 228,
+        "z": 357.9632873535156
+      },
+      "id": "BANK_BUSH_36",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 9.853769302368164,
+        "x": 246,
+        "z": 285.619140625
+      },
+      "id": "BANK_BUSH_37",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 12.7317476272583,
+        "x": 264,
+        "z": 356.9180908203125
+      },
+      "id": "BANK_BUSH_38",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 10.76107406616211,
+        "x": 282,
+        "z": 283.8717041015625
+      },
+      "id": "BANK_BUSH_39",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 13.471222877502441,
+        "x": 300,
+        "z": 354.497314453125
+      },
+      "id": "BANK_BUSH_40",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 11.765981674194336,
+        "x": 318,
+        "z": 280.81756591796875
+      },
+      "id": "BANK_BUSH_41",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 14.245479583740234,
+        "x": 336,
+        "z": 350.8601989746094
+      },
+      "id": "BANK_BUSH_42",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 12.733477592468262,
+        "x": 354,
+        "z": 276.6575012207031
+      },
+      "id": "BANK_BUSH_43",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 14.96124267578125,
+        "x": 372,
+        "z": 346.2458801269531
+      },
+      "id": "BANK_BUSH_44",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 13.533120155334473,
+        "x": 390,
+        "z": 271.66510009765625
+      },
+      "id": "BANK_BUSH_45",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 15.513932228088379,
+        "x": 408,
+        "z": 340.9577941894531
+      },
+      "id": "BANK_BUSH_46",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 14.060037612915039,
+        "x": 426,
+        "z": 266.16864013671875
+      },
+      "id": "BANK_BUSH_47",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 15.804332733154297,
+        "x": 444,
+        "z": 335.3437194824219
+      },
+      "id": "BANK_BUSH_48",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 14.252957344055176,
+        "x": 462,
+        "z": 260.52960205078125
+      },
+      "id": "BANK_BUSH_49",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 15.760772705078125,
+        "x": 480,
+        "z": 329.77276611328125
+      },
+      "id": "BANK_BUSH_50",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 14.102875709533691,
+        "x": 498,
+        "z": 255.11874389648438
+      },
+      "id": "BANK_BUSH_51",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 15.358563423156738,
+        "x": 516,
+        "z": 324.611328125
+      },
+      "id": "BANK_BUSH_52",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 13.648966789245605,
+        "x": 534,
+        "z": 250.2919158935547
+      },
+      "id": "BANK_BUSH_53",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 14.629197120666504,
+        "x": 552,
+        "z": 320.19879150390625
+      },
+      "id": "BANK_BUSH_54",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 12.963961601257324,
+        "x": 570,
+        "z": 246.36651611328125
+      },
+      "id": "BANK_BUSH_55",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 13.656618118286133,
+        "x": 588,
+        "z": 316.8253479003906
+      },
+      "id": "BANK_BUSH_56",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 12.136089324951172,
+        "x": 606,
+        "z": 243.60067749023438
+      },
+      "id": "BANK_BUSH_57",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 12.56332778930664,
+        "x": 624,
+        "z": 314.7127685546875
+      },
+      "id": "BANK_BUSH_58",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 11.25538444519043,
+        "x": 642,
+        "z": 242.17626953125
+      },
+      "id": "BANK_BUSH_59",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 11.491718292236328,
+        "x": 660,
+        "z": 314.0000305175781
+      },
+      "id": "BANK_BUSH_60",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 10.408367156982422,
+        "x": 678,
+        "z": 242.18698120117188
+      },
+      "id": "BANK_BUSH_61",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 10.58495044708252,
+        "x": 696,
+        "z": 314.7340087890625
+      },
+      "id": "BANK_BUSH_62",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 9.67923641204834,
+        "x": 714,
+        "z": 243.632080078125
+      },
+      "id": "BANK_BUSH_63",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 9.968810081481934,
+        "x": 732,
+        "z": 316.86639404296875
+      },
+      "id": "BANK_BUSH_64",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    },
+    {
+      "folder": "Vegetation",
+      "position_studs": {
+        "y": 9.15129280090332,
+        "x": 750,
+        "z": 246.4165496826172
+      },
+      "id": "BANK_BUSH_65",
+      "status": "UNVERIFIED",
+      "yaw_degrees": 0,
+      "size_studs": {
+        "y": 4,
+        "x": 4,
+        "z": 4
+      }
+    }
+  ],
+  "version": "0.1",
+  "geographic_coordinates": null,
+  "axis_mapping": {
+    "y": "up",
+    "x": "east",
+    "z": "south"
+  },
+  "parts": 2970,
+  "separate_home_distance": {
+    "anchor": [
+      200,
+      0
+    ],
+    "home": [
+      600,
+      0
+    ],
+    "plane": "XZ",
+    "distance_studs": 400,
+    "distance_metres": 200,
+    "type": "fictional straight-line"
+  }
+}

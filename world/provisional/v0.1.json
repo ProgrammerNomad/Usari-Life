@@ -1,0 +1,374 @@
+{
+  "version": "0.1",
+  "verification": "UNVERIFIED",
+  "fictional": true,
+  "source": "authored prototype; not traced imagery",
+  "studs_per_metre": 2,
+  "axis": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "geographic_coordinates": null,
+  "separate_home_distance": {
+    "anchor": [
+      200,
+      0
+    ],
+    "home": [
+      600,
+      0
+    ],
+    "plane": "XZ",
+    "distance_studs": 400,
+    "distance_metres": 200,
+    "type": "fictional straight-line"
+  },
+  "features": [
+    {
+      "id": "HOUSE_01",
+      "position_xz": [
+        -150,
+        -70
+      ],
+      "yaw_degrees": 10,
+      "size_studs": [
+        22,
+        11,
+        19
+      ],
+      "variant": 1,
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "HOUSE_02",
+      "position_xz": [
+        -104,
+        -86
+      ],
+      "yaw_degrees": -8,
+      "size_studs": [
+        24,
+        12,
+        21
+      ],
+      "variant": 2,
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "HOUSE_03",
+      "position_xz": [
+        -58,
+        -66
+      ],
+      "yaw_degrees": 15,
+      "size_studs": [
+        26,
+        13,
+        23
+      ],
+      "variant": 3,
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "HOUSE_04",
+      "position_xz": [
+        -165,
+        -18
+      ],
+      "yaw_degrees": 30,
+      "size_studs": [
+        28,
+        11,
+        19
+      ],
+      "variant": 4,
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "HOUSE_05",
+      "position_xz": [
+        -112,
+        -25
+      ],
+      "yaw_degrees": -5,
+      "size_studs": [
+        22,
+        12,
+        21
+      ],
+      "variant": 5,
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "HOUSE_06",
+      "position_xz": [
+        -62,
+        -12
+      ],
+      "yaw_degrees": 8,
+      "size_studs": [
+        24,
+        13,
+        23
+      ],
+      "variant": 6,
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "HOUSE_07",
+      "position_xz": [
+        -130,
+        65
+      ],
+      "yaw_degrees": 175,
+      "size_studs": [
+        26,
+        11,
+        19
+      ],
+      "variant": 7,
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "HOUSE_08",
+      "position_xz": [
+        -82,
+        74
+      ],
+      "yaw_degrees": 190,
+      "size_studs": [
+        28,
+        12,
+        21
+      ],
+      "variant": 8,
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "HOUSE_09",
+      "position_xz": [
+        -34,
+        90
+      ],
+      "yaw_degrees": 170,
+      "size_studs": [
+        22,
+        13,
+        23
+      ],
+      "variant": 9,
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "HOUSE_10",
+      "position_xz": [
+        -150,
+        118
+      ],
+      "yaw_degrees": 160,
+      "size_studs": [
+        24,
+        11,
+        19
+      ],
+      "variant": 10,
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "HOUSE_11",
+      "position_xz": [
+        -95,
+        130
+      ],
+      "yaw_degrees": 182,
+      "size_studs": [
+        26,
+        12,
+        21
+      ],
+      "variant": 11,
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "HOUSE_12",
+      "position_xz": [
+        -43,
+        142
+      ],
+      "yaw_degrees": 195,
+      "size_studs": [
+        28,
+        13,
+        23
+      ],
+      "variant": 12,
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "HOUSE_13",
+      "position_xz": [
+        35,
+        -65
+      ],
+      "yaw_degrees": -10,
+      "size_studs": [
+        22,
+        11,
+        19
+      ],
+      "variant": 13,
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "HOUSE_14",
+      "position_xz": [
+        82,
+        -75
+      ],
+      "yaw_degrees": 12,
+      "size_studs": [
+        24,
+        12,
+        21
+      ],
+      "variant": 14,
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "HOUSE_15",
+      "position_xz": [
+        137,
+        -62
+      ],
+      "yaw_degrees": -18,
+      "size_studs": [
+        26,
+        13,
+        23
+      ],
+      "variant": 15,
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "HOUSE_16",
+      "position_xz": [
+        28,
+        -17
+      ],
+      "yaw_degrees": 8,
+      "size_studs": [
+        28,
+        11,
+        19
+      ],
+      "variant": 16,
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "HOUSE_17",
+      "position_xz": [
+        80,
+        -22
+      ],
+      "yaw_degrees": -5,
+      "size_studs": [
+        22,
+        12,
+        21
+      ],
+      "variant": 17,
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "HOUSE_18",
+      "position_xz": [
+        142,
+        -12
+      ],
+      "yaw_degrees": 18,
+      "size_studs": [
+        24,
+        13,
+        23
+      ],
+      "variant": 18,
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "HOUSE_19",
+      "position_xz": [
+        30,
+        76
+      ],
+      "yaw_degrees": 175,
+      "size_studs": [
+        26,
+        11,
+        19
+      ],
+      "variant": 19,
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "HOUSE_20",
+      "position_xz": [
+        82,
+        85
+      ],
+      "yaw_degrees": 190,
+      "size_studs": [
+        28,
+        12,
+        21
+      ],
+      "variant": 20,
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "HOUSE_21",
+      "position_xz": [
+        137,
+        65
+      ],
+      "yaw_degrees": 165,
+      "size_studs": [
+        22,
+        13,
+        23
+      ],
+      "variant": 21,
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "HOUSE_22",
+      "position_xz": [
+        143,
+        123
+      ],
+      "yaw_degrees": 182,
+      "size_studs": [
+        24,
+        11,
+        19
+      ],
+      "variant": 22,
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "HOME_SEPARATE_01",
+      "position_xz": [
+        600,
+        0
+      ],
+      "yaw_degrees": 90,
+      "size_studs": [
+        32,
+        15,
+        27
+      ],
+      "variant": 24,
+      "status": "UNVERIFIED"
+    }
+  ]
+}
