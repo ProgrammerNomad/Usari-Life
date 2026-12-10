@@ -175,3 +175,7 @@ An observation can be high-confidence evidence of a label but not of current gro
 - No Google Maps/Street View image is imported into Roblox.
 - Contradictions retained for review rather than averaged into invented certainty.
 - Director approves the evidence set before it becomes construction input.
+
+## Director correction references — 2026-12-10
+
+REF-M3-CORRECTION-01 and REF-M3-CORRECTION-02 record the two newly supplied Google Maps screenshots, including the annotated village and home. See [intake, confidence and unresolved layout details](director-layout-corrections.md). Reference-only: no tracing or Roblox imagery import. Existing feature register remains unchanged.
