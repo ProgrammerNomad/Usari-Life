@@ -179,3 +179,7 @@ An observation can be high-confidence evidence of a label but not of current gro
 ## Director correction references — 2026-12-10
 
 REF-M3-CORRECTION-01 and REF-M3-CORRECTION-02 record the two newly supplied Google Maps screenshots, including the annotated village and home. See [intake, confidence and unresolved layout details](director-layout-corrections.md). Reference-only: no tracing or Roblox imagery import. Existing feature register remains unchanged.
+
+## River sources and home bends — 2026-12-10
+
+REF-M3-CORRECTION-03 through REF-M3-CORRECTION-05 are recorded with filenames, sources and uncertainties in [v0.3 reference intake](../layout-revision-v0.3.md). Director confirms mountain-source river, open reservoir-source tributary and a riverbank approach followed by three home-road turns. All placement remains provisional; Google imagery is reference-only.

@@ -1,0 +1,93 @@
+{
+  "version": "0.3",
+  "verification": "UNVERIFIED",
+  "geographic_coordinates": null,
+  "studs_per_metre": 2,
+  "axis": {
+    "x": "east",
+    "y": "up",
+    "z": "south"
+  },
+  "supersedes": "v0.2 home road/home position; new source features augment river topology",
+  "basis": "Director verbal descriptions and annotations of the prototype. No Google imagery geometry traced.",
+  "features": [
+    {
+      "id": "HOME_SEPARATE_01",
+      "represents": "HOME-001",
+      "position_studs": [
+        1750,
+        16.1010456,
+        850
+      ],
+      "yaw_degrees": 90
+    },
+    {
+      "id": "RESERVOIR_01",
+      "position_studs": [
+        900,
+        8,
+        1200
+      ],
+      "radii_studs": [
+        220,
+        150
+      ],
+      "outlet": "Open water into RIVER_02; no intervening earth barrier"
+    },
+    {
+      "id": "MOUNTAIN_SOURCE_01",
+      "position_studs": [
+        2190,
+        null,
+        -850
+      ],
+      "role": "Upstream source landscape; existing village hill retained"
+    },
+    {
+      "id": "RIVER_SOURCE_01",
+      "position_studs": [
+        2007.938887599865,
+        36,
+        -940
+      ]
+    },
+    {
+      "id": "RIVER_01",
+      "source": "RIVER_SOURCE_01",
+      "joins_at": "CONFLUENCE_01"
+    },
+    {
+      "id": "RIVER_02",
+      "source": "RESERVOIR_01",
+      "joins_at": "CONFLUENCE_01"
+    }
+  ],
+  "home_road": {
+    "bank_segment": "x=2000+20*sin(z/160)-60; z=0..700",
+    "bends_after_bank_segment": 3,
+    "turn_points_xz": [
+      [
+        1921.1275561539808,
+        700
+      ],
+      [
+        1830,
+        700
+      ],
+      [
+        1830,
+        850
+      ]
+    ],
+    "gate_xz": [
+      1783.5,
+      850
+    ]
+  },
+  "uncertainties": [
+    "All coordinates and dimensions authored placeholders.",
+    "Screenshot's 600 m is a displayed Google route estimate with endpoints not independently verified; not a measured game-road target.",
+    "No surveyed reservoir boundary, dam type, mountain height, exact road bearings, or UP-MP border determined.",
+    "Native water renders waves but does not simulate directional river current."
+  ]
+}
