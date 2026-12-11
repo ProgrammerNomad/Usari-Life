@@ -1,0 +1,13 @@
+{
+  "verification": "UNVERIFIED",
+  "geographic_coordinates": null,
+  "studs_per_metre": 2,
+  "reason": "Main-road clearance; authored offsets only",
+  "position_overrides": {
+    "HOUSE_04": [-165, 9.725692749, -28],
+    "HOUSE_16": [28, 13.507442474, -19],
+    "HOUSE_18": [142, 15.809414864, -20],
+    "HOUSE_21": [137, 17.428640366, 71]
+  },
+  "supersedes": "These four positions in historical placed registers only"
+}

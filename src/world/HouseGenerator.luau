@@ -48,5 +48,17 @@ function G.OnGenerate(params,target)
   params:Pause()
   local pot=part("ClayPot",Vector3.new(1.5,2,1.5),Vector3.new(w/3+i*1.8,1,d/2+3),Color3.fromRGB(164,88,55),Enum.Material.CeramicTiles);pot.Shape=Enum.PartType.Ball
  end
+ -- Low-part-count household furnishings; clear central doorway retained.
+ part("StorageTrunk",Vector3.new(4,2.5,2),Vector3.new(-w/2+3,2.25,-d/2+2),Color3.fromRGB(56,80,75),Enum.Material.Metal)
+ part("SleepingCot",Vector3.new(5,.5,8),Vector3.new(w/2-4,1.8,-2),Color3.fromRGB(137,108,65),Enum.Material.Wood)
+ part("CotBedding",Vector3.new(4.8,.25,7.5),Vector3.new(w/2-4,2.18,-2),Color3.fromRGB(174,82+v*2,58),Enum.Material.Fabric)
+ for _,x in ipairs({w/2-6,w/2-2}) do for _,z in ipairs({-5,1}) do part("CotLeg",Vector3.new(.3,1.3,.3),Vector3.new(x,1.3,z),Color3.fromRGB(80,58,37),Enum.Material.Wood) end end
+ part("KitchenShelf",Vector3.new(4,.3,1.4),Vector3.new(-w/2+3,4,-d/2+1.3),Color3.fromRGB(105,74,43),Enum.Material.Wood)
+ for i=1,3 do
+  local vessel=part("KitchenVessel",Vector3.new(.7,.9,.7),Vector3.new(-w/2+1.5+i,4.6,-d/2+1.3),Color3.fromRGB(156,158,151),Enum.Material.Metal);vessel.Shape=Enum.PartType.Ball
+ end
+ local planter=part("Planter",Vector3.new(2,1.5,2),Vector3.new(w/3,1,d/2+11),Color3.fromRGB(145,78,47),Enum.Material.Ground)
+ local plant=part("Plant",Vector3.new(2,2,2),Vector3.new(w/3,2.6,d/2+11),Color3.fromRGB(62,110,41),Enum.Material.Grass);plant.Shape=Enum.PartType.Ball;plant.CanCollide=false
+ part("GrainBasket",Vector3.new(2.5,.7,2.5),Vector3.new(-w/3, .7,d/2+14),Color3.fromRGB(181,146,81),Enum.Material.Wood)
 end
 return G
