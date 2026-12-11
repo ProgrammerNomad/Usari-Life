@@ -1,6 +1,6 @@
 -- Local-only fictional resident interactions. Server validates distance, hold and cooldown.
 local M={}
-local Tween=game:GetService("TweenService")
+local Motion=require(game.ReplicatedStorage.UsariLife.Shared.Utilities.CharacterMotion)
 local Players=game:GetService("Players")
 local states={}
 local function valid(player,r)
@@ -54,7 +54,7 @@ function M.Start(cast)
    local original,other,face=arm.CFrame,left.CFrame,head.CFrame
    local cycles=0
    local function pose(part,cf,duration)
-    local t=Tween:Create(part,TweenInfo.new(duration,Enum.EasingStyle.Sine,Enum.EasingDirection.InOut),{CFrame=cf});t:Play();t.Completed:Wait()
+    Motion.Pose(part,cf,duration)
    end
    while r.Parent do
     if r:GetAttribute("TravelRequested") then
@@ -80,7 +80,9 @@ function M.Start(cast)
      cycles+=1;r:SetAttribute("RoutineCycles",cycles);r:SetAttribute("RoutineState",watering and "Watering" or (sorting and "Sorting" or "Resting"))
      local drops=r:FindFirstChild("WaterDrops",true);if drops then drops.Rate=12 end
      if watering or sorting then
-      pose(arm,original*CFrame.Angles(watering and -.6 or -.3,0,.15),.65);pose(arm,original,.65)
+      pose(arm,Motion.Shoulder(arm,original,watering and -.5 or -.35,.12),.85)
+      if sorting then pose(left,Motion.Shoulder(left,other,-.35,-.12),.65);pose(left,other,.65) end
+      pose(arm,original,.85)
      else pose(head,face*CFrame.Angles(0,.12,0),.7);pose(head,face,.7) end
      if drops then drops.Rate=0 end
      task.wait(1.2)

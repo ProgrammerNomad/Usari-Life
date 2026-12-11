@@ -32,3 +32,6 @@ E greetings/wave, thanks/nod and three F hold-to-help activities now implemented
 
 ## Walking and school slice completed — 2026-12-11
 Four courtyard walkers, a short demo daily schedule, six pupils, one teacher and session-only book delivery are now implemented. This supersedes the earlier no-mission/no-walking status above. See [validation and remaining work](school-routines-and-delivery.md).
+
+## Classroom and animation polish — 2026-12-11
+Walkable classroom, benches/books, teacher lesson gestures, seated pupil activities and connected procedural walking/details added. See [visual roadmap and validation](classroom-and-character-polish.md). Production rigged meshes and authored animation clips remain future work.

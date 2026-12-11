@@ -1,4 +1,5 @@
 -- Small fictional daily schedule. Non-colliding ambient walkers follow computed routes.
+local Motion=require(game.ReplicatedStorage.UsariLife.Shared.Utilities.CharacterMotion)
 local Pathfinding=game:GetService("PathfindingService")
 local world=workspace.UsariLife
 local cast=world.Characters.Residents
@@ -20,7 +21,8 @@ local function walk(r,destination)
  r:SetAttribute("LastPathStatus","Success")
  local blocked=false;local nextIndex=1
  local conn=path.Blocked:Connect(function(i) if i>=nextIndex then blocked=true end end)
- local locals={};for _,p in ipairs(r:GetChildren()) do if p:IsA("BasePart") then locals[p]=r:GetPivot():ToObjectSpace(p.CFrame) end end
+ local locals=Motion.Capture(r)
+ local heading=r:GetPivot().Rotation
  local time=0
  for i,wp in ipairs(path:GetWaypoints()) do
   nextIndex=i
@@ -30,18 +32,17 @@ local function walk(r,destination)
    local duration=(b-a).Magnitude/5
    local elapsed=0
    while elapsed<duration do
-    if blocked then conn:Disconnect();return false end
-    local dt=task.wait(.08);elapsed+=dt;time+=dt
+    if blocked then Motion.Apply(r,r:GetPivot(),locals,0,0);conn:Disconnect();return false end
+    local dt=task.wait(1/30);elapsed+=dt;time+=dt
     local pos=a:Lerp(b,math.min(1,elapsed/duration))
-    local cf=CFrame.lookAt(pos,pos+flat.Unit);r:PivotTo(cf)
-    for p,localCF in pairs(locals) do
-     local swing=(p.Name=="Leg" or p.Name=="WorkingArm" or p.Name=="LeftArm") and math.sin(time*10)*(localCF.X>0 and 1 or -1)*.25 or 0
-     p.CFrame=cf*localCF*CFrame.Angles(swing,0,0)
-    end
+    local desired=CFrame.lookAt(Vector3.zero,flat.Unit)
+    heading=heading:Lerp(desired,math.min(1,dt*7))
+    local cf=CFrame.new(pos+Vector3.new(0,math.sin(time*14)*.025,0))*heading
+    Motion.Apply(r,cf,locals,time*7,math.min(1,time*3))
    end
   end
  end
- local final=r:GetPivot();for p,cf in pairs(locals) do p.CFrame=final*cf end
+ Motion.Apply(r,r:GetPivot(),locals,0,0)
  conn:Disconnect();return true
 end
 for _,r in ipairs(cast:GetChildren()) do
@@ -79,17 +80,63 @@ task.spawn(function()
   day+=1
  end
 end)
--- School children alternate lessons and a short, obstacle-free playground circuit.
+-- Seated reading/writing, classroom lessons and staggered supervised breaks.
+local school=world.World.Facilities.SCHOOL_01
+local teacher=world.Characters.SchoolCast.TEACHER_01
+task.spawn(function()
+ local arm=teacher.WorkingArm;local neutral=arm.CFrame
+ local head=teacher.Head;local face=head.CFrame;local lesson=0
+ local board=school.Classroom.Blackboard.SurfaceGui.Lesson
+ local topics={"MATHEMATICS\n2 + 3 = 5\n5 + 4 = ?", "READING\nRiver • Village • School\nRead aloud together", "ENVIRONMENT\nSave water • Plant trees\nKeep our village clean"}
+ while teacher.Parent do
+  lesson+=1;teacher:SetAttribute("TeachingCycles",lesson)
+  teacher:SetAttribute("SchoolState","Explaining lesson");board.Text=topics[(lesson-1)%#topics+1]
+  Motion.Pose(arm,Motion.Shoulder(arm,neutral,-1.1,-.3),.8)
+  Motion.Pose(head,face*CFrame.Angles(0,.22,0),.7)
+  task.wait(2)
+  Motion.Pose(arm,neutral,.8);Motion.Pose(head,face,.7)
+  teacher:SetAttribute("SchoolState","Listening to pupils");task.wait(4)
+ end
+end)
 for index,npc in ipairs(world.Characters.SchoolCast:GetChildren()) do
  if npc:GetAttribute("Role")=="Student" then
   task.spawn(function()
-   local home=npc:GetPivot();local offset=home.Y-bottom(npc)
+   local home=npc:GetPivot();local offset=home.Y-bottom(npc);local standing=Motion.Capture(npc)
+   local seated={}
+   for p,cf in pairs(standing) do
+    seated[p]=cf
+    if p.Name=="LegLeft" or p.Name=="LegRight" then seated[p]=Motion.Shoulder(p,cf,1.35) end
+    if p.Name=="WorkingArm" or p.Name=="LeftArm" then seated[p]=Motion.Shoulder(p,cf,.85) end
+   end
+   for p,cf in pairs(seated) do
+    local follow=p:GetAttribute("FollowPart");local driver=follow and npc:FindFirstChild(follow)
+    if driver and standing[driver] then seated[p]=seated[driver]*standing[driver]:ToObjectSpace(standing[p]) end
+   end
    while npc.Parent do
-    npc:SetAttribute("SchoolState","Lesson");task.wait(12+index)
+    Motion.Apply(npc,home,seated,0,0)
+    npc:SetAttribute("SchoolState","Reading / writing")
+    local arm=npc.WorkingArm;local neutral=arm.CFrame;local head=npc.Head;local face=head.CFrame
+    for i=1,3 do
+     Motion.Pose(head,face*CFrame.Angles(.18,0,0),.7)
+     Motion.Pose(arm,Motion.Shoulder(arm,neutral,.12,.06),.8)
+     Motion.Pose(arm,neutral,.8);Motion.Pose(head,face,.7)
+     task.wait(1+index*.15)
+    end
+    npc:SetAttribute("SchoolState","Raising hand")
+    Motion.Pose(arm,Motion.Shoulder(arm,neutral,1.5),.6);task.wait(1);Motion.Pose(arm,neutral,.6)
+    task.wait(3+index)
+    Motion.Apply(npc,home,standing,0,0)
     npc:SetAttribute("SchoolState","Playtime")
-    walk(npc,home.Position+Vector3.new(4,-offset,5))
-    walk(npc,home.Position-Vector3.new(0,offset,0));npc:PivotTo(home)
-    npc:SetAttribute("PlayCycles",(npc:GetAttribute("PlayCycles") or 0)+1)
+    local ok=walk(npc,Vector3.new(-68+(index%3)*5,15,-143))
+    if ok then task.wait(3);ok=walk(npc,home.Position-Vector3.new(0,offset,0)) end
+    if ok then
+     Motion.Apply(npc,home,standing,0,0)
+     npc:SetAttribute("PlayCycles",(npc:GetAttribute("PlayCycles") or 0)+1)
+    else
+     -- Stay visible and retry the classroom route before resuming the seated pose.
+     repeat task.wait(3);ok=walk(npc,home.Position-Vector3.new(0,offset,0)) until ok or not npc.Parent
+     if npc.Parent then Motion.Apply(npc,home,standing,0,0) end
+    end
    end
   end)
  end
