@@ -26,3 +26,6 @@ No mission, walking AI, daily schedule or persistent rewards implemented yet. Gr
 Rebuild: install updated HouseGenerator; run stage 13 once, stage 14 once, refresh stage 07 and 08; install ResidentFactory and ResidentActivities and create the six residents using Factory.Create(home,index). Generated furnishings are regeneration-safe.
 [Resident courtyard](screenshots/milestone-3/resident-courtyard.jpg)
 [Road clearance](screenshots/milestone-3/residential-clearance.jpg)
+
+## Interaction slice completed — 2026-12-11
+E greetings/wave, thanks/nod and three F hold-to-help activities now implemented. See [interaction validation and limits](resident-interactions.md). Walking AI, persistent missions and detailed player tool animations remain planned.
