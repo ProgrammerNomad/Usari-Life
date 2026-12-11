@@ -5,7 +5,7 @@ local Players=game:GetService("Players")
 local states={}
 local function valid(player,r)
  local c=player.Character;local h=c and c:FindFirstChildOfClass("Humanoid");local root=c and c:FindFirstChild("HumanoidRootPart")
- return h and h.Health>0 and root and (root.Position-r.Head.Position).Magnitude<=13
+ return not r:GetAttribute("TravelRequested") and h and h.Health>0 and root and (root.Position-r.Head.Position).Magnitude<=13
 end
 local function message(player,text)
  player:SetAttribute("VillageMessage",text)
@@ -57,6 +57,12 @@ function M.Start(cast)
     local t=Tween:Create(part,TweenInfo.new(duration,Enum.EasingStyle.Sine,Enum.EasingDirection.InOut),{CFrame=cf});t:Play();t.Completed:Wait()
    end
    while r.Parent do
+    if r:GetAttribute("TravelRequested") then
+     r:SetAttribute("AnimationPaused",true)
+     while r.Parent and r:GetAttribute("TravelRequested") do task.wait(.1) end
+     original,other,face=arm.CFrame,left.CFrame,head.CFrame
+     r:SetAttribute("AnimationPaused",false)
+    end
     local action=s.pending;s.pending=nil
     if action then
      r:SetAttribute("RoutineState",action)

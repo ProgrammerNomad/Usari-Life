@@ -29,3 +29,6 @@ Rebuild: install updated HouseGenerator; run stage 13 once, stage 14 once, refre
 
 ## Interaction slice completed — 2026-12-11
 E greetings/wave, thanks/nod and three F hold-to-help activities now implemented. See [interaction validation and limits](resident-interactions.md). Walking AI, persistent missions and detailed player tool animations remain planned.
+
+## Walking and school slice completed — 2026-12-11
+Four courtyard walkers, a short demo daily schedule, six pupils, one teacher and session-only book delivery are now implemented. This supersedes the earlier no-mission/no-walking status above. See [validation and remaining work](school-routines-and-delivery.md).
